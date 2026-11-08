@@ -24,3 +24,11 @@ test("blog link checker reports a missing internal target", async () => {
     /リンク先が存在しません \(\/missing\.html\)/
   );
 });
+
+test("blog link checker also rejects a missing video poster", async () => {
+  const rootDir = await fs.mkdtemp(path.join(os.tmpdir(), "hizakozou-video-links-"));
+  await fs.mkdir(path.join(rootDir, "blog", "posts", "sample"), {recursive:true});
+  await fs.writeFile(path.join(rootDir,"blog","index.html"),'<video poster="/videos/missing-poster.webp"></video>',"utf8");
+  await fs.writeFile(path.join(rootDir,"blog","posts","sample","index.html"),'<a href="/blog/">一覧</a>',"utf8");
+  await assert.rejects(() => checkBlogLinks({rootDir}), /リンク先が存在しません \(\/videos\/missing-poster\.webp\)/);
+});

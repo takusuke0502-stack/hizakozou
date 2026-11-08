@@ -40,7 +40,7 @@ async function collectPostPages(blogDir) {
 
 function extractLocalReferences(html) {
   const values = [];
-  for (const match of html.matchAll(/\b(?:href|src)=["']([^"']+)["']/gi)) {
+  for (const match of html.matchAll(/\b(?:href|src|poster)=["']([^"']+)["']/gi)) {
     values.push(match[1]);
   }
   for (const match of html.matchAll(/\bsrcset=["']([^"']+)["']/gi)) {

@@ -23,3 +23,53 @@ body.article-page.article-page{--primary:#285847;--accent:#285847;--editorial-in
 
 .article-page #main .article-section p a,.article-page #main .article-section li a{color:#285847;text-decoration-color:#789b83}
 .article-page #main .article-meta{color:#4e6358}
+
+/* Portrait videos and full source frames stay readable without cropping. */
+.article-page #main .article-video-figure,.article-page #main .article-body-figure--portrait{max-width:420px;margin-inline:auto}
+.article-page #main .article-video{display:block;width:100%;height:auto;background:#111;object-fit:contain;border-radius:4px}
+.article-page #main .article-body-figure--portrait img{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:contain}
+
+
+/* Compact reading rhythm; consultation decoration must never cover the copy. */
+.article-page #main .article-content .article-section{margin:36px 0 0}
+.article-page #main .article-content p{margin:0 0 16px}
+.article-page #main .article-content .article-section p,.article-page #main .article-content .article-section li{line-height:1.85}
+.article-page #main .article-content .article-section>h2{margin:0 0 16px;padding-bottom:12px}
+.article-page #main .article-content .article-section h3{margin-top:24px;margin-bottom:8px}
+.article-page #main .article-content figure{margin-block:24px}
+.article-page #main .article-content .article-readable-lead{margin-bottom:24px}
+.article-page #main .article-content .article-toc--disclosure{margin-block:24px}
+.article-page #main .article-content .article-mid-cta{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;max-width:100%;margin:28px 0;padding:18px 20px;border:1px solid #e5d4c2;border-radius:8px;background:#fff8ef;box-shadow:none}
+.article-page #main .article-content .article-mid-cta::before,.article-page #main .article-content .article-mid-cta h2::before,.article-page #main .article-content .article-mid-cta h2::after{content:none;display:none}
+.article-page #main .article-mid-cta>div{min-width:0}
+.article-page #main .article-content .article-mid-cta p{margin:0;color:#253c31;line-height:1.7;overflow-wrap:anywhere}
+.article-page #main .article-content .article-mid-cta .article-mid-cta__eyebrow{margin:0 0 6px;font-size:13px;font-weight:700;color:#8d5228}
+.article-page #main .article-content .article-mid-cta h2{margin:0 0 8px;padding:0;border:0;background:none;color:#1d4939;font-size:20px;line-height:1.55;overflow-wrap:anywhere}
+.article-page #main .article-content .article-mid-cta__button{box-sizing:border-box;width:100%;min-width:0;min-height:44px;padding:10px 16px;white-space:normal;line-height:1.5;background:#285847;color:#fff;box-shadow:none}
+.article-page #main .article-content .article-mid-cta__button:focus-visible{outline:3px solid #9e661e;outline-offset:3px}
+.article-page #main .article-content .faq-section,.article-page #main .article-content .faq-block{margin:32px 0;padding:20px 0 0;background:transparent}
+.article-page #main .faq-section__intro{gap:4px;margin-bottom:12px;padding:0}
+.article-page #main .faq-section__intro p{margin:0;font-size:12px;font-weight:700;color:#245b82}
+.article-page #main .faq-section__intro h2{margin:0;padding:0 0 10px;color:#1b4232;font-size:24px;line-height:1.5}
+.article-page #main .faq-list{border:1px solid #ccd9e4;border-radius:8px;background:#fff;box-shadow:none}
+.article-page #main .faq-item{gap:8px;margin:0;padding:16px 14px;border:0;border-radius:0}
+.article-page #main .faq-item+.faq-item{border-top:1px solid #dae2e9}
+.article-page #main .faq-item__question,.article-page #main .faq-item__answer{grid-template-columns:26px minmax(0,1fr);gap:10px;min-width:0}
+.article-page #main .faq-item__label{width:26px;min-height:26px;font-size:13px;border-radius:4px;box-shadow:none}
+.article-page #main .faq-item__question .faq-item__label{background:#245b82;color:#fff}
+.article-page #main .faq-item__answer .faq-item__label{background:#b24c42;color:#fff}
+.article-page #main .article-content .faq-item__question p{margin:0;color:#204e70;font-weight:700;font-size:16px;line-height:1.7;overflow-wrap:anywhere}
+.article-page #main .article-content .faq-item__answer p{margin:0;color:#25372d;font-weight:400;font-size:16px;line-height:1.7;overflow-wrap:anywhere}
+@media(max-width:600px){
+ .article-page #main .article-content .article-section{margin-top:30px}
+ .article-page #main .article-content .article-mid-cta{padding:16px;gap:12px}
+ .article-page #main .article-content .article-mid-cta h2{font-size:18px}
+ .article-page #main .faq-section__intro h2{font-size:22px}
+ .article-page #main .faq-item{padding:14px 12px}
+ .article-page #main .faq-item__question,.article-page #main .faq-item__answer{gap:8px}
+}
+
+/* Blue questions and terracotta answers provide restrained color accents. */
+.article-page #main .faq-section__intro h2::after{background:#245b82}
+.article-page #main .article-content .point-box>h2,.article-page #main .article-content .note-box>h2{color:#245b82;border-bottom-color:#b9cddd}
+.article-page #main .article-content .caution-box>h2{color:#9b4138;border-bottom-color:#dcb5ae}

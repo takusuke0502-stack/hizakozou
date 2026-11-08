@@ -10,6 +10,7 @@ import {
   buildPostContent,
   normalizeSymptomPageDesign,
   parseMarkdownImage,
+  parseMarkdownVideo,
   renderBody,
   replaceDirectoryAtomically,
   selectBlogRelatedPosts
@@ -182,9 +183,9 @@ test("sciatica root-cause column is published and linked from the blog index", (
 
   assert.match(indexHtml, /href="posts\/sciatica-root-cause\/"/);
   assert.match(postHtml, /<h1>【健康コラム】お尻から太ももの裏がビリビリ…坐骨神経痛で確認したい腰・股関節・身体の使い方<\/h1>/);
-  assert.match(postHtml, /お尻から太ももの裏のビリビリした痛みやしびれでお悩みの方へ。柏市あけぼのの整体院ひざこぞうが/);
-  assert.match(postHtml, /典型的な症状チェックリスト/);
-  assert.match(postHtml, /店舗情報・アクセス/);
+  assert.match(postHtml, /<meta name="description" content="お尻から太ももの裏がビリビリする/);
+  assert.match(postHtml, /どんな場面でつらくなりますか？/);
+  assert.match(postHtml, /店舗情報・アクセス|ご相談・アクセス/);
   assert.match(postHtml, /LINEで相談する/);
   assert.doesNotMatch(postHtml, /\*\*/);
   assert.doesNotMatch(postHtml, /必ず改善|完全に解放|100%戻る|一生根本改善することはない/);
@@ -502,7 +503,7 @@ test("femoral neuralgia article separates weakness red flags and publishes appro
   assert.match(generated, /article-content--readable-v3/);
   assert.match(generated, /femoral-neuralgia-hero-480\.webp 480w/);
   assert.equal((generated.match(/class="article-body-figure"/g) ?? []).length, 1);
-  assert.match(generated, /自宅で行うのは、セルフケアよりセルフチェック/);
+  assert.match(generated, /家では、普段と違うことをメモしておく/);
   assert.doesNotMatch(generated, /femoral-neuralgia-self-care/);
   assert.doesNotMatch(imageManifest, /femoral-neuralgia-self-care/);
   assert.match(generated, /MedlinePlus 大腿神経機能不全/);
@@ -783,7 +784,7 @@ test("buildPostContent starts with article content and keeps consultation guidan
   assert.match(html, /id="section-1"/);
   assert.doesNotMatch(html, /この記事の内容/);
   assert.match(html, /article-mid-cta/);
-  assert.match(html, /読んでいて自分も近いと感じたら/);
+  assert.match(html, /気になることは、LINEからご相談ください/);
   assert.match(html, /symptom-card--article/);
   assert.match(html, /article-meta__date/);
   assert.match(html, /faq-item__question/);
@@ -978,14 +979,13 @@ test("replaceDirectoryAtomically keeps the current directory when new output gen
 });
 
 test("checked-in generated blog posts stay in sync with box-type rules", () => {
-  const kneeEffusionHtml = readFileSync(new URL("../blog/posts/knee-effusion-water-in-knee/index.html", import.meta.url), "utf8");
-  const hipWhileWalkingHtml = readFileSync(new URL("../blog/posts/hip-pain-while-walking/index.html", import.meta.url), "utf8");
-
-  assert.match(kneeEffusionHtml, /article-section point-box/);
-  assert.match(kneeEffusionHtml, /article-section caution-box/);
-  assert.match(kneeEffusionHtml, /article-section note-box/);
-  assert.match(hipWhileWalkingHtml, /article-section point-box/);
-  assert.match(hipWhileWalkingHtml, /article-section note-box/);
+  const data = JSON.parse(readFileSync(new URL("../data/blog-posts.json", import.meta.url), "utf8"));
+  const sectionOpenings = html => [...html.matchAll(/<section class="article-section[^"]*"><h2[^>]*>/g)].map(match => match[0]);
+  for (const post of data.posts) {
+    const html = readFileSync(new URL(`../blog/posts/${post.slug}/index.html`, import.meta.url), "utf8");
+    const expected = buildPostContent(data.site, post, []);
+    assert.deepEqual(sectionOpenings(html), sectionOpenings(expected), `${post.slug}: generated section styles match the current headings`);
+  }
 });
 
 test("generated blog pages use canonical root links instead of index.html", () => {
@@ -1015,12 +1015,12 @@ test("knee-pain-daily-care article is indexable and aligned with squatting and s
   assert.match(html, /<h1>[^<]*しゃがむ・正座で膝が痛い[^<]*<\/h1>/);
 
   const expectedSections = [
-    "しゃがむと膝が痛いときに多いパターン",
-    "正座で膝が痛いときに確認したいこと",
+    "しゃがむとき、膝だけで頑張っていませんか？",
+    "正座では、どのタイミングで痛みますか？",
     "立ち上がりで膝に負担が集まりやすい理由",
-    "整体院ひざこぞうで確認しているポイント",
-    "医療機関を優先した方がよいサイン",
-    "柏市でしゃがむ・正座の膝痛に悩む方への相談導線"
+    "当院では、しゃがみ方や立ち方も見ていきます",
+    "腫れや急な痛みがあるときは、先に整形外科へ",
+    "いつ、どんな動きで痛むかを教えてください"
   ];
 
   for (const section of expectedSections) {
@@ -1068,4 +1068,36 @@ test("article reference disclosure keeps sources accessible and TOC anchors vali
   assert.match(html, /href="https:\/\/example\.org\/research"/);
   assert.match(html, /<section class="article-section"><h2 id="section-1">普段の使い方<\/h2>/);
   assert.doesNotMatch(html, /<section class="article-references"><details[^>]*\bopen/);
+});
+
+test("standalone local MP4 links provide an accessible user-controlled video", () => {
+  const input = '[腸腰筋の実演](/videos/iliopsoas-seated-self-care.mp4 "48秒の説明")';
+  assert.deepEqual(parseMarkdownVideo(input), {title:"腸腰筋の実演",src:"/videos/iliopsoas-seated-self-care.mp4",caption:"48秒の説明"});
+  const html = renderBody({body:['- 姿勢を確認',input,'ゆっくり動かします。']});
+  assert.match(html, /<video class="article-video" controls playsinline preload="metadata"/);
+  assert.match(html, /poster="\/videos\/iliopsoas-seated-self-care-poster\.webp"/);
+  assert.match(html, /<source src="\/videos\/iliopsoas-seated-self-care\.mp4" type="video\/mp4">/);
+  assert.match(html, /<track kind="captions"[^>]*\.ja\.vtt"[^>]*srclang="ja"/);
+  assert.match(html, /aria-label="腸腰筋の実演"/);
+  assert.match(html, /<figcaption>48秒の説明<\/figcaption>/);
+  assert.ok(html.indexOf('</ul>') < html.indexOf('<video'));
+  assert.ok(html.indexOf('</figure>') < html.indexOf('ゆっくり動かします。'));
+  assert.doesNotMatch(html, /\bautoplay\b|<iframe/);
+});
+
+test("video embeds reject external paths and preserve ordinary links and images", () => {
+  for (const input of ['[動画](https://example.org/clip.mp4)','[動画](/videos/../clip.mp4)','[動画](javascript:alert(1))','本文の中の[動画](/videos/clip.mp4)','[動画](/videos/clip.webm)']) assert.equal(parseMarkdownVideo(input),null);
+  const html = renderBody({body:['[施術について](/msm.html)','![姿勢](/image/posture.webp "説明")']});
+  assert.match(html, /href="\/msm\.html"/);
+  assert.match(html, /src="\/image\/posture\.webp"/);
+  assert.doesNotMatch(html, /<video/);
+});
+
+test("portrait source frames keep their full aspect ratio and escaped descriptions", () => {
+  const html = renderBody({body:['![骨盤と太もも](/image/blog/sample/setup-portrait.webp "説明 <script>")']});
+  assert.match(html, /article-body-figure--portrait/);
+  assert.match(html, /width="720" height="1280"/);
+  assert.match(html, /alt="骨盤と太もも"/);
+  assert.match(html, /&lt;script&gt;/);
+  assert.doesNotMatch(html, /<script>/);
 });

@@ -3487,9 +3487,9 @@ function buildArticleMidCta(site, post) {
   const ctaLabel = post.cta?.label || site.cta?.label || "LINEで相談する";
   return `<section class="article-mid-cta">
             <div>
-              <p class="article-mid-cta__eyebrow">相談の目安</p>
-              <h2>読んでいて自分も近いと感じたら、来院前に相談できます</h2>
-              <p>痛み方や困っている動作は人によって違います。記事の内容に近い不安があれば、LINEで今の状態を送っていただいて大丈夫です。</p>
+              <p class="article-mid-cta__eyebrow">来院前のご相談</p>
+              <h2>気になることは、LINEからご相談ください</h2>
+              <p>痛みのこと、普段の生活で困っていること。来院前に聞いておきたいことがあれば、LINEから気軽にご相談ください。</p>
             </div>
             <a class="article-mid-cta__button" href="${escapeHtml(ctaHref)}" target="_blank" rel="noopener noreferrer">${escapeHtml(ctaLabel)}</a>
           </section>`;
@@ -3583,10 +3583,16 @@ export function renderBody(block) {
   };
 
   for (const item of items) {
+    const video = parseMarkdownVideo(item);
+    if (video) {
+      flushBullets();
+      chunks.push(renderArticleVideo(video));
+      continue;
+    }
     const image = parseMarkdownImage(item);
     if (image) {
       flushBullets();
-      chunks.push(renderArticleImage(image));
+      chunks.push(image.src.endsWith("-portrait.webp") ? renderPortraitArticleImage(image) : renderArticleImage(image));
       continue;
     }
     const bulletMatch = String(item).match(/^[-*]\s+(.+)$/);
@@ -3600,6 +3606,32 @@ export function renderBody(block) {
   flushBullets();
 
   return chunks.join("");
+}
+
+export function parseMarkdownVideo(value) {
+  const match = String(value || "").trim().match(/^\[([^\]]+)\]\((\/videos\/[a-z0-9][a-z0-9_/-]*\.mp4)(?:\s+"([^"]*)")?\)$/i);
+  if (!match) return null;
+  return { title: match[1].trim(), src: match[2], caption: String(match[3] || "").trim() };
+}
+
+function renderArticleVideo(video) {
+  const base = video.src.slice(0, -4);
+  return `<figure class="article-body-figure article-video-figure">
+            <video class="article-video" controls playsinline preload="metadata" poster="${escapeHtml(base)}-poster.webp" width="720" height="1376" aria-label="${escapeHtml(video.title)}">
+              <source src="${escapeHtml(video.src)}" type="video/mp4">
+              <track kind="captions" src="${escapeHtml(base)}.ja.vtt" srclang="ja" label="日本語の説明">
+              <a href="${escapeHtml(video.src)}">${escapeHtml(video.title)}をMP4で見る</a>
+            </video>
+            <figcaption>${escapeHtml(video.caption || video.title)}</figcaption>
+          </figure>`;
+}
+
+function renderPortraitArticleImage(image) {
+  const caption = image.caption ? `<figcaption>${escapeHtml(image.caption)}</figcaption>` : "";
+  return `<figure class="article-body-figure article-body-figure--portrait">
+            <img src="${escapeHtml(image.src)}" alt="${escapeHtml(image.alt)}" loading="lazy" decoding="async" width="720" height="1280">
+            ${caption}
+          </figure>`;
 }
 
 export function parseMarkdownImage(value) {

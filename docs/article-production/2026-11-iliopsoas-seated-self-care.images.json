@@ -1,0 +1,29 @@
+{
+  "videoOriginal": "ユーザー提供：腸腰筋セルフケア_解剖図入り.mp4",
+  "videoSha256": "c3133142b26ede20f5f8e444a0c8cd0b0d209ae64024fbaba7a61e1d4cad5ba0",
+  "publishedVideo": "/videos/iliopsoas-seated-self-care.mp4",
+  "videoOperation": "The original file is preserved. Article copy adds a 96px black footer below the full uncropped 720x1280 frame for native controls. H264 CRF18 encode; original AAC audio copied; duration remains 48 seconds.",
+  "stills": [
+    {
+      "sourceTimeSeconds": 10,
+      "output": "/image/blog/iliopsoas-seated-self-care/setup-portrait.webp",
+      "operation": "Original full 720x1280 frame; no change to the demonstrated movement or burned-in text"
+    },
+    {
+      "sourceTimeSeconds": 18,
+      "output": "/image/blog/iliopsoas-seated-self-care/lift-portrait.webp",
+      "operation": "Original full 720x1280 frame; no change to the demonstrated movement or burned-in text"
+    },
+    {
+      "sourceTimeSeconds": 26,
+      "output": "/image/blog/iliopsoas-seated-self-care/rounded-back-portrait.webp",
+      "operation": "Original full 720x1280 frame; no change to the demonstrated movement or burned-in text"
+    },
+    {
+      "sourceTimeSeconds": 18,
+      "output": "/image/blog/iliopsoas-seated-self-care/hero-{480,768,1200}.webp",
+      "operation": "Crop x0 y280 width720 height480 to show waist, raised thigh and knee; preserve original demonstrated movement"
+    }
+  ],
+  "generatedImages": false
+}
