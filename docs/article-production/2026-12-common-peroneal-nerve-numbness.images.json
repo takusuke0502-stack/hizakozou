@@ -1,0 +1,18 @@
+{
+  "created": "2026-12-02",
+  "tool": "built-in image_gen",
+  "transparentBackground": false,
+  "slug": "common-peroneal-nerve-numbness",
+  "assets": [
+    {
+      "key": "consultation",
+      "prompt": "Use case: illustration-story. Create one landscape web editorial illustration for a Japanese patient education article about outer shin numbness. An older Japanese man with short gray hair, muted olive polo, dark charcoal trousers rolled just slightly to show the front/outer shin, sits on a chair at a modest bright orthopedic exam room. In a natural dialogue with a Japanese clinician seated at his side, the patient indicates the outside of his own lower shin with one hand without pressing, and the clinician listens with a clipboard resting on their lap. The illustration accompanies text that symptoms can have several sources and that the consultation should include the whole leg and lower back. This is a listening scene, no manipulation or exercise. Use muted sage/olive and cream, fine realistic pencil contours and soft watercolor on a warm off-white background, grounded and gentle Japanese clinic illustration look. Both people and the visible shin should be centered and large, with margins and no cropped limbs. No text, no logos, no diagrams, no arrows or colored symptom overlays. Landscape approximately 3:2.",
+      "source": "content/assets/blog/common-peroneal-nerve-numbness/common-peroneal-nerve-numbness-consultation.png",
+      "outputs": [
+        "image/blog/common-peroneal-nerve-numbness/common-peroneal-nerve-numbness-consultation-480.webp",
+        "image/blog/common-peroneal-nerve-numbness/common-peroneal-nerve-numbness-consultation-768.webp",
+        "image/blog/common-peroneal-nerve-numbness/common-peroneal-nerve-numbness-consultation-1200.webp"
+      ]
+    }
+  ]
+}
