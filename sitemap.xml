@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://hizakozou.jp/blog/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -57,6 +57,12 @@
   <url>
     <loc>https://hizakozou.jp/reservation.html</loc>
     <lastmod>2026-10-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hizakozou.jp/blog/posts/seated-low-back-pain-leg-numbness/</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

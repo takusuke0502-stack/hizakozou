@@ -1,0 +1,38 @@
+{
+  "created": "2026-12-11",
+  "tool": "built-in image_gen",
+  "transparentBackground": false,
+  "slug": "seated-low-back-pain-leg-numbness",
+  "assets": [
+    {
+      "key": "hero",
+      "prompt": "Use case: illustration-story. Editorial watercolor with subtle graphite outlines and fine paper texture for a Japanese patient education blog about lower back pain and leg numbness while sitting. Calm natural light, warm cream, soft sage, light oak, restrained navy accents. Clear shapes on a phone screen. No text or visible letters, no diagram, red pain marks, arrows, logos, before-after implication or treatment claim. This is an everyday scene, not a demonstration. A Japanese man in his early sixties with short salt-and-pepper hair, pale sage knit cardigan over a cream shirt, and navy trousers, sitting at a home office desk. He pauses from paperwork and thoughtfully places one hand lightly near the outside of his thigh while the other rests on the desk. Three-quarter angle with relaxed neutral facial expression. The chair, lower back silhouette and both legs are visible. Pull back with 20% breathing room above and below the figure for a centered 16:9 web crop. Landscape 16:9 cover.",
+      "source": "content/assets/blog/seated-low-back-pain-leg-numbness/seated-low-back-pain-leg-numbness-hero.png",
+      "outputs": [
+        "image/blog/seated-low-back-pain-leg-numbness/seated-low-back-pain-leg-numbness-hero-480.webp",
+        "image/blog/seated-low-back-pain-leg-numbness/seated-low-back-pain-leg-numbness-hero-768.webp",
+        "image/blog/seated-low-back-pain-leg-numbness/seated-low-back-pain-leg-numbness-hero-1200.webp"
+      ]
+    },
+    {
+      "key": "break",
+      "prompt": "Use case: illustration-story. Editorial watercolor with subtle graphite outlines and fine paper texture for a Japanese patient education blog about lower back pain and leg numbness while sitting. Calm natural light, warm cream, soft sage, light oak, restrained navy accents. Clear shapes on a phone screen. No text or visible letters, no diagram, red pain marks, arrows, logos, before-after implication or treatment claim. This is an everyday scene, not a demonstration. A Japanese man around sixty, short salt-and-pepper hair, pale sage cardigan and navy trousers, calmly takes a short standing break beside a stable chair and a desk after working seated for a while, by a bright window. Natural comfortable neutral upright posture, arms relaxed with no stretching or forced posture. Show fully visible shoes, full body and chair. Landscape 3:2.",
+      "source": "content/assets/blog/seated-low-back-pain-leg-numbness/seated-low-back-pain-leg-numbness-break.png",
+      "outputs": [
+        "image/blog/seated-low-back-pain-leg-numbness/seated-low-back-pain-leg-numbness-break-480.webp",
+        "image/blog/seated-low-back-pain-leg-numbness/seated-low-back-pain-leg-numbness-break-768.webp",
+        "image/blog/seated-low-back-pain-leg-numbness/seated-low-back-pain-leg-numbness-break-1200.webp"
+      ]
+    },
+    {
+      "key": "notes",
+      "prompt": "Use case: illustration-story. Editorial watercolor with subtle graphite outlines and fine paper texture for a Japanese patient education blog about lower back pain and leg numbness while sitting. Calm natural light, warm cream, soft sage, light oak, restrained navy accents. Clear shapes on a phone screen. No text or visible letters, no diagram, red pain marks, arrows, logos, before-after implication or treatment claim. This is an everyday scene, not a demonstration. A Japanese man around sixty with short salt-and-pepper hair wearing a sage cardigan and navy trousers, seated at a light wooden table in a calm home, writes notes in an open notebook about his everyday leg symptoms before a clinic visit. Show his face, writing hand, notebook and a small blank clock face or plain mug, natural grip and hand anatomy. Abstract pencil strokes only. Landscape 3:2.",
+      "source": "content/assets/blog/seated-low-back-pain-leg-numbness/seated-low-back-pain-leg-numbness-notes.png",
+      "outputs": [
+        "image/blog/seated-low-back-pain-leg-numbness/seated-low-back-pain-leg-numbness-notes-480.webp",
+        "image/blog/seated-low-back-pain-leg-numbness/seated-low-back-pain-leg-numbness-notes-768.webp",
+        "image/blog/seated-low-back-pain-leg-numbness/seated-low-back-pain-leg-numbness-notes-1200.webp"
+      ]
+    }
+  ]
+}
