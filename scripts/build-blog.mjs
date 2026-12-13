@@ -3119,7 +3119,7 @@ export function buildIndexContent(site, posts, categoryMap) {
     <article class="article-list-item article-list-item--card">
       <a class="article-list-item__link" href="posts/${post.slug}/" data-blog-card data-category="${escapeHtml(post.category.slug)}" data-symptoms="${escapeHtml(symptomValues.join(" "))}" data-search="${escapeHtml(searchText)}">
         <div class="article-list-item__thumb">
-          <img src="..${post.eyecatch}"${articleImageCandidates(post.eyecatch)} alt="${escapeHtml(post.heroAlt || post.title)}" loading="${index === 0 ? "eager" : "lazy"}" decoding="async"${index === 0 ? ' fetchpriority="high"' : ""} width="480" height="300">
+          <img src="..${post.eyecatch}"${articleImageCandidates(post.eyecatch, "(max-width: 760px) 88px, 144px")} alt="${escapeHtml(post.heroAlt || post.title)}" loading="${index === 0 ? "eager" : "lazy"}" decoding="async"${index === 0 ? ' fetchpriority="high"' : ""} width="480" height="300">
         </div>
         <div class="article-list-item__body">
           <div class="article-list-item__meta">
