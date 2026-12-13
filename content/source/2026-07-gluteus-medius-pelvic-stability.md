@@ -47,6 +47,8 @@ draft: false
 
 ![歩行中の骨盤と上半身の動きの違い](/image/blog/gluteus-medius-pelvic-stability/gluteus-medius-pelvic-stability-factors-1200.webp "歩行の左右差を説明するための例です。見た目だけで原因を断定することはできません。")
 
+いつも同じ側に傾くのが気になる方へ、[歩くと体が片側に傾くときの肩の高さ](/blog/posts/body-tilt-shoulder-height/)についても書きました。
+
 ## 急にふらつく、力が入りにくいときは医療機関へ
 
 次の変化がある場合は、運動や施術より医療機関での確認を優先してください。

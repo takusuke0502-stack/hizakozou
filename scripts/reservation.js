@@ -3,6 +3,7 @@
   const form = document.getElementById("reservationForm");
   const submitButton = document.getElementById("reservationSubmit");
   const successPanel = document.getElementById("reservationSuccess");
+  const help = document.getElementById("reservationHelp");
   const formError = document.getElementById("form-error");
   const formPanel = document.getElementById("reservationFormPanel");
   const openFormButton = document.getElementById("openReservationForm");
@@ -80,7 +81,11 @@
     [1, 2, 3].forEach((number) => {
       const date = document.getElementById(`date${number}`);
       const time = document.getElementById(`time${number}`);
-      if (date.value && new Date(`${date.value}T00:00:00`).getDay() === 0) {
+      if (date.value && date.value < date.min) {
+        date.setAttribute("aria-invalid", "true");
+        document.getElementById("date-error").textContent = "今日以降の日付をお選びください。";
+        firstInvalid ||= date;
+      } else if (date.value && new Date(`${date.value}T00:00:00`).getDay() === 0) {
         date.setAttribute("aria-invalid", "true");
         document.getElementById("date-error").textContent = "日曜日は定休日です。月曜日から土曜日の間でお選びください。";
         firstInvalid ||= date;
@@ -124,22 +129,35 @@
 
   async function submitForm() {
     const body = new URLSearchParams(new FormData(form)).toString();
-    const response = await fetch(GAS_URL, {
-      method: "POST",
-      headers: { "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8" },
-      body
-    });
-    const contentType = response.headers.get("content-type") || "";
-    const payload = contentType.includes("application/json") ? await response.json() : null;
-    if (!response.ok || payload?.ok === false || payload?.status === "error") {
-      throw new Error(payload?.message || `HTTP ${response.status}`);
+    const controller = new AbortController();
+    const timeout = window.setTimeout(() => controller.abort(), 30000);
+    try {
+      const response = await fetch(GAS_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8" },
+        body,
+        signal: controller.signal
+      });
+      const contentType = response.headers.get("content-type") || "";
+      if (!/^application\/json(?:\s*;|$)/i.test(contentType)) return "unknown";
+      const payload = await response.json();
+      if (payload?.ok === false || payload?.status === "error") return "rejected";
+      return response.ok && payload?.ok === true && payload?.status === "success"
+        ? "accepted"
+        : "unknown";
+    } catch {
+      // A lost response does not tell us whether the request reached the clinic.
+      return "unknown";
+    } finally {
+      window.clearTimeout(timeout);
     }
   }
 
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
-    if (document.getElementById("website").value) return;
+    if (form.hidden || submitButton.disabled || document.getElementById("website").value) return;
 
+    if (help) help.hidden = true;
     const invalid = validate();
     if (invalid) {
       invalid.focus();
@@ -152,22 +170,34 @@
     submitButton.setAttribute("aria-busy", "true");
     submitButton.querySelector("span").textContent = "送信しています…";
 
-    try {
-      await submitForm();
-      window.hkTrackEvent?.("reservation_request_submit", { content_group: "reservation" });
-      window.hkTrackConversion?.("form_submit");
-      form.hidden = true;
-      successPanel.hidden = false;
-      successPanel.focus();
-      successPanel.scrollIntoView({ behavior: "smooth", block: "center" });
-    } catch (error) {
-      console.error("Reservation request submit error:", error);
-      formError.textContent = "送信できませんでした。時間をおいて再度お試しいただくか、LINEまたは電話をご利用ください。";
-      formError.focus();
-    } finally {
+    const result = await submitForm();
+    submitButton.removeAttribute("aria-busy");
+    if (result !== "accepted") {
       submitButton.disabled = false;
-      submitButton.removeAttribute("aria-busy");
       submitButton.querySelector("span").textContent = "予約希望日時を送信する";
+      formError.textContent = result === "rejected"
+        ? "予約希望を受け付けられませんでした。入力内容をご確認のうえ、もう一度お試しください。"
+        : "受付できたか確認できませんでした。すでに届いている場合があります。再送する前に、電話またはLINEでお問い合わせください。";
+      if (help) help.hidden = false;
+      formError.focus();
+      return;
+    }
+
+    form.hidden = true;
+    successPanel.hidden = false;
+    successPanel.focus();
+    successPanel.scrollIntoView({ behavior: "smooth", block: "center" });
+
+    // Tracking must never turn an accepted request into a retry.
+    try {
+      window.hkTrackEvent?.("reservation_request_submit", { content_group: "reservation" });
+    } catch {
+      // The analytics script may be blocked.
+    }
+    try {
+      window.hkTrackConversion?.("form_submit");
+    } catch {
+      // The existing conversion integration is independent of the receipt.
     }
   });
 

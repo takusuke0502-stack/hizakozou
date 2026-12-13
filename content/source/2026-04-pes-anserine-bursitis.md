@@ -25,6 +25,8 @@ replaceSlug: pes-anserine-bursitis-knee-inner-pain
 
 この付着部やその周辺の滑液包（クッションの役割をする袋）に炎症が起きた状態を鵞足炎と呼びます。
 
+[膝の内側の鵞足部に痛みがあるとき](/blog/posts/pes-anserine-medial-knee-pain/)の記事では、どんな動作で痛むかを具体例で紹介しています。
+
 ## 歩くときや立ち上がるときに、内側がズキッとする
 
 - 膝の内側・やや下の部分が押すと痛い

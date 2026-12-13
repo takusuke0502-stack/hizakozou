@@ -112,6 +112,8 @@ button.reserve-method-card__action:hover, button.reserve-method-card__action:foc
 .reserve-field [aria-invalid="true"], .reserve-date-row [aria-invalid="true"] { border-color: #c94f3a; background: #fff8f6; }
 .reserve-consent { display: flex; align-items: flex-start; gap: 10px; color: #39463f; font-size: 0.82rem; font-weight: 600; line-height: 1.65; }
 .reserve-consent input { flex: 0 0 auto; width: 19px; height: 19px; margin-top: 3px; accent-color: var(--reserve-green); }
+.reserve-help { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; margin-top: 10px; }
+.reserve-help a { display: inline-flex; align-items: center; min-height: 44px; color: var(--reserve-green-dark); font-weight: 700; text-underline-offset: 4px; }
 .reserve-form-error { margin: 16px 0 0; border-radius: 7px; background: #fff0ed; color: #9e301f; padding: 11px 13px; font-size: 0.82rem; font-weight: 700; }
 .reserve-submit { display: flex; width: 100%; min-height: 58px; align-items: center; justify-content: center; gap: 10px; margin-top: 22px; border: 0; border-radius: 8px; background: var(--reserve-green); color: #fff; font-size: 1.05rem; font-weight: 800; box-shadow: 0 9px 22px rgba(22, 107, 69, 0.18); transition: background 0.2s ease, transform 0.2s ease; }
 .reserve-submit:hover, .reserve-submit:focus-visible { background: var(--reserve-green-dark); transform: translateY(-1px); outline: none; }
@@ -138,7 +140,8 @@ button.reserve-method-card__action:hover, button.reserve-method-card__action:foc
 .reserve-alternatives__note { margin: 18px 0 0; color: var(--reserve-muted); font-size: 0.76rem; font-weight: 600; }
 .reserve-success { padding: 45px 24px; text-align: center; }
 .reserve-success > svg { width: 58px; height: 58px; margin: 0 auto 16px; color: var(--reserve-green); }
-.reserve-success h3 { margin: 0; color: var(--reserve-green-dark); font-size: 1.55rem; }
+.reserve-success h2 { margin: 0; color: var(--reserve-green-dark); font-size: 1.55rem; }
+.reserve-success h2 span { display: inline-block; }
 .reserve-success p { max-width: 36rem; margin: 14px auto 22px; color: var(--reserve-muted); }
 .reserve-success a { display: inline-flex; min-height: 46px; align-items: center; border: 1px solid var(--reserve-border); border-radius: 7px; padding: 0 18px; color: var(--reserve-green-dark); font-weight: 800; text-decoration: none; }
 

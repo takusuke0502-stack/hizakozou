@@ -43,6 +43,8 @@ draft: false
 
 ![長時間の座位、運転、歩行時のお尻の負担を振り返る図](/image/blog/piriformis-deep-buttock-pain/piriformis-deep-buttock-pain-factors-1200.webp "症状と重なった生活場面を振り返る図です。図の姿勢が原因だと断定するものではありません。")
 
+腰に近いところが片側だけ痛む方は、[片側の腰・お尻の痛みと仙腸関節](/blog/posts/sacroiliac-joint-buttock-pain/)も参考にしてください。
+
 ## 痛いところまで、無理に伸ばさなくて大丈夫です
 
 お尻を強く伸ばし、痛みやしびれが出るか試す方法が紹介されることがあります。しかし、刺激で症状が増しても、原因の特定にはなりません。

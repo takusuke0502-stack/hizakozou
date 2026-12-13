@@ -47,6 +47,8 @@ draft: false
 
 ![歩行、階段、靴下の着脱で股関節の症状が目立つ場面](/image/blog/hip-osteoarthritis-groin-pain/hip-osteoarthritis-groin-pain-factors-1200.webp "症状が出た生活場面を振り返るための例です。痛みが出る動作を繰り返す必要はありません。")
 
+床の物を拾うときに困る方へ、[しゃがむと股関節が痛いときの動き方](/blog/posts/hip-pain-squatting/)もまとめました。
+
 ## 急な痛みや、脚に体重をかけられないときは受診を
 
 次のような変化がある場合は、整体や運動より医療機関での確認を優先してください。

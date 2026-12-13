@@ -63,6 +63,8 @@ draft: false
 
 特に太ももの外側が気になるときは、[太ももの外側のしびれと大腿外側皮神経](/blog/posts/lateral-thigh-pain-lateral-femoral-cutaneous-nerve/)もご覧ください。
 
+膝より下に違和感がある方には、[すねの外側のしびれと総腓骨神経](/blog/posts/common-peroneal-nerve-numbness/)についても書いています。
+
 ## 家で動かす前に、症状の変化を見てください
 
 しびれを強くする動きはやめてください。医療機関から運動を止められていない方も、無理のない範囲にとどめましょう。

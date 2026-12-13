@@ -47,6 +47,8 @@ draft: false
 
 ![長時間座る、前かがみで持ち上げる、荷物を運ぶ場面](/image/blog/lumbar-disc-herniation-leg-symptoms/lumbar-disc-herniation-leg-symptoms-factors-1200.webp "症状が出た生活場面を振り返るための図です。同じ動作を再現して確かめる必要はありません。")
 
+[太ももの前がしびれるときに医師に伝えたいこと](/blog/posts/femoral-neuralgia/)も、受診前のメモに役立ちます。
+
 ## 脚の力や排尿・排便に変化があれば早めに受診
 
 次のような場合は整体や運動より医療機関を優先してください。
