@@ -1,5 +1,6 @@
 ---
 title: 朝起きると腰が痛い｜寝起きのこわばりで確認したいこと
+seoTitle: 朝の腰のこわばりで確認したいこと
 slug: morning-low-back-stiffness
 date: 2026-08-03
 updatedDate: 2026-08-03

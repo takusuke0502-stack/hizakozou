@@ -346,6 +346,7 @@ export async function parseSourceFile(filePath, context) {
     slug: required(meta.slug, "slug", filePath),
     replaceSlug: String(meta.replaceSlug || "").trim(),
     title: required(meta.title, "title", filePath),
+    seoTitle: String(meta.seoTitle || "").trim(),
     date: required(meta.date, "date", filePath),
     updatedDate: meta.updated || meta.updatedDate || meta.date,
     description: required(meta.description, "description", filePath),
@@ -638,6 +639,7 @@ export function toBlogPost(parsed, site, existing = {}) {
   return {
     slug: parsed.slug,
     title: parsed.title,
+    ...(parsed.seoTitle ? { seoTitle: parsed.seoTitle } : {}),
     description: parsed.description,
     date: parsed.date,
     updatedDate: parsed.updatedDate || existing.updatedDate || parsed.date,

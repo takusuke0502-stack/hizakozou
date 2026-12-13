@@ -1,5 +1,6 @@
 ---
 title: 肩こりが続く原因は姿勢だけ？呼吸と肩甲骨から見直すセルフケア
+seoTitle: 肩こりと姿勢・呼吸・肩甲骨の関係
 slug: shoulder-stiffness-posture-breathing
 date: 2026-04-18
 updatedDate: 2026-07-18

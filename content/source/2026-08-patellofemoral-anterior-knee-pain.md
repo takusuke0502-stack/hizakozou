@@ -1,5 +1,6 @@
 ---
 title: 階段・しゃがみで膝のお皿まわりが痛む｜確認したい負担
+seoTitle: 階段やしゃがむ動きで膝のお皿が痛むとき
 slug: patellofemoral-anterior-knee-pain
 date: 2026-07-30
 updatedDate: 2026-07-30

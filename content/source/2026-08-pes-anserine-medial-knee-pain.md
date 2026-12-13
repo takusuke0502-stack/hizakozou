@@ -1,5 +1,6 @@
 ---
 title: 膝の内側が痛む｜鵞足部と似た症状の確認ポイント
+seoTitle: 膝の内側の鵞足部に痛みがあるとき
 slug: pes-anserine-medial-knee-pain
 date: 2026-08-10
 updatedDate: 2026-08-10

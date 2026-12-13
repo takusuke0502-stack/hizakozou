@@ -1,5 +1,6 @@
 ---
 title: 立ち上がり・階段で膝が痛む｜変形性膝関節症と日常動作の見方
+seoTitle: 変形性膝関節症で立つときや階段がつらい方へ
 slug: knee-osteoarthritis-daily-movement
 date: 2026-07-21
 updatedDate: 2026-07-21

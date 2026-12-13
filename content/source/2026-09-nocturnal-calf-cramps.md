@@ -1,5 +1,6 @@
 ---
 title: 夜中にふくらはぎがつる｜こむら返りで記録したいこと
+seoTitle: 夜中にふくらはぎがつるときの記録
 slug: nocturnal-calf-cramps
 date: 2026-08-16
 updatedDate: 2026-08-16

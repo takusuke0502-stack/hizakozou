@@ -1,5 +1,6 @@
 ---
 title: 五十肩で腕が上がらないときに大切なこと｜無理に動かす前の考え方
+seoTitle: 五十肩で腕が上がらないときの動かし方
 slug: frozen-shoulder-safe-movement
 date: 2026-04-18
 updatedDate: 2026-07-18

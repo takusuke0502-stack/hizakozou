@@ -1,5 +1,7 @@
 ---
 title: 膝をかばって腰までつらいときの見方
+seoTitle: 膝をかばって腰までつらいときの見方
+author: 川上卓哉
 slug: lower-back-pain-and-knee-link
 date: 2026-03-31
 updatedDate: 2026-06-24

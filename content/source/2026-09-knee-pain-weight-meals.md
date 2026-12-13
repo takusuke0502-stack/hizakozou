@@ -1,5 +1,6 @@
 ---
 title: 膝の痛みと体重管理｜食事を減らしすぎないための考え方
+seoTitle: 膝の痛みと体重管理｜食事量の考え方
 slug: knee-pain-weight-meals
 date: 2026-09-01
 updatedDate: 2026-09-01

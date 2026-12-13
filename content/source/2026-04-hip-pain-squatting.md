@@ -1,5 +1,8 @@
 ---
 title: 柏市でしゃがむと股関節が痛い方へ｜股関節の硬さと膝痛の関係
+seoTitle: しゃがむと股関節が痛いときの確認点
+author: 川上卓哉
+referencePreset: guide-hip
 slug: hip-pain-squatting
 date: 2026-04-19
 description: 床の物を取るときや、靴下を履くときに股関節が痛む。膝まで気になる方へ、しゃがむときの股関節・膝・足首のつながり、家での工夫、無理なく動く練習についてお話しします。

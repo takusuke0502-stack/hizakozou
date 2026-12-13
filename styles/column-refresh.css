@@ -73,3 +73,11 @@ body.article-page.article-page{--primary:#285847;--accent:#285847;--editorial-in
 .article-page #main .faq-section__intro h2::after{background:#245b82}
 .article-page #main .article-content .point-box>h2,.article-page #main .article-content .note-box>h2{color:#245b82;border-bottom-color:#b9cddd}
 .article-page #main .article-content .caution-box>h2{color:#9b4138;border-bottom-color:#dcb5ae}
+
+.column-path { padding-block: 1rem; font-size: .95rem; }
+.column-path a { text-decoration: underline; }
+.article-page .article-meta__date::before { content: none; }
+.article-page .article-meta { flex-wrap: wrap; }
+.article-page .article-meta__date { white-space: nowrap; }
+.article-page .column-author-photo { width: 80px; height: auto; border-radius: 10px; margin: .75rem 0; }
+.article-page #main .article-content .article-comparison { padding: clamp(16px, 4vw, 32px); border: 1px solid #b7d0df; background: #f5fafc; border-radius: 12px; }

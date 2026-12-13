@@ -1,5 +1,6 @@
 ---
 title: 足腰の筋力が気になる方へ｜たんぱく質を食事でどう考える？
+seoTitle: 高齢期の足腰の筋力とたんぱく質のとり方
 slug: protein-leg-strength-older-adults
 date: 2026-08-18
 updatedDate: 2026-08-18

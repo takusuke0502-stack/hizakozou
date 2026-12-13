@@ -63,6 +63,11 @@
       const result = contentType.includes("application/json") ? await response.json() : null;
       if (!response.ok || result?.ok !== true || result?.status !== "success") throw new Error("送信できませんでした。");
       form.reset();
+      try {
+        window.hkTrackEvent?.("contact_success", { content_group: "contact" });
+      } catch {
+        // Measurement failures must not prompt a second submission.
+      }
       status.textContent = "送信を受け付けました。返信をお待ちください。";
     } catch {
       status.textContent = "送信できませんでした。LINEまたは電話でご連絡ください。";

@@ -1,5 +1,8 @@
 ---
 title: 膝痛の施術で確認している7つのポイント
+seoTitle: 膝痛の施術で確認する7つのポイント
+author: 川上卓哉
+referencePreset: guide-knees
 slug: seven-checkpoints-for-knee-pain-improvement
 date: 2026-04-03
 description: 膝の施術なのに、足の指や股関節も見るのはなぜ？当院で着目している7つの場所を、日常の動きとのつながりとあわせてお話しします。施術でゆるめたあと、筋肉を使う練習へどうつなげるかもご紹介します。

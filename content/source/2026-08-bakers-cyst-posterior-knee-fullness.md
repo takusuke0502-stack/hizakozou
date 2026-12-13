@@ -1,5 +1,6 @@
 ---
 title: 膝裏が張る・腫れる｜ベーカー嚢腫で受診したい変化
+seoTitle: 膝裏の腫れとベーカー嚢腫の受診目安
 slug: bakers-cyst-posterior-knee-fullness
 date: 2026-08-02
 updatedDate: 2026-08-02

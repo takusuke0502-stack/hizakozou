@@ -1,5 +1,6 @@
 ---
 title: 柏駅周辺で膝痛に悩む方へ｜階段・歩き始め・正座の見方
+seoTitle: 柏駅周辺で膝が痛む方へ｜階段と歩き始め
 slug: kashiwa-station-knee-pain-guide
 date: 2026-05-04
 updatedDate: 2026-07-18

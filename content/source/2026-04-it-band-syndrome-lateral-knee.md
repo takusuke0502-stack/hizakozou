@@ -1,5 +1,8 @@
 ---
 title: 膝の外側が痛む腸脛靭帯症候群とは？原因・特徴・整体でのアプローチ
+seoTitle: 腸脛靭帯症候群と膝の外側の痛み
+author: 川上卓哉
+referencePreset: guide-itband
 slug: it-band-syndrome-lateral-knee
 date: 2026-04-12
 description: 走るときだけでなく、階段の下りや長く歩いたあとに膝の外側が痛む。腸脛靭帯症候群が気になる方へ、症状の出方や負担のかかり方、活動量の調整と受診の目安をお話しします。

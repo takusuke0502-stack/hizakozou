@@ -1,5 +1,6 @@
 ---
 title: 歩くと身体が片側へ傾く｜肩の高さと骨盤・体幹を一緒に見る理由
+seoTitle: 歩くと体が片側に傾くときの肩と骨盤
 slug: body-tilt-shoulder-height
 date: 2026-08-24
 updatedDate: 2026-08-24

@@ -56,3 +56,14 @@
 
 @media(min-width:701px) and (max-width:1000px){.clinic-header-location{display:none}.clinic-header-actions{margin-left:auto}}
 @media(max-width:360px){.clinic-header__inner{padding-inline:12px}.clinic-instagram-link{display:none}}
+
+/* Patient navigation within the page, separate from the global menu. */
+.clinic-topic-note { margin: 1.25rem auto; max-width: 60rem; line-height: 1.9; }
+.clinic-topic-links { display: flex; gap: .25rem 1rem; flex-wrap: wrap; margin-top: 1rem; }
+.clinic-topic-links a, .clinic-topic-note a { display: inline-block; padding-block: .55rem; color: #155576; text-decoration: underline; text-underline-offset: .25em; }
+.clinic-topic-links a { min-height: 44px; }
+.clinic-web-booking { margin: 1rem 0; line-height: 1.8; }
+.clinic-web-booking a { display: inline-block; padding-block: .55rem; color: inherit; font-weight: bold; text-decoration: underline; text-underline-offset: .2em; }
+.circle-link b { text-align: center; font-size: 12px; line-height: 1.35; }
+.column__intro .circle-link span, .news-showcase__intro .circle-link span { font-size: 18px; }
+.approach__links + .clinic-topic-links { justify-content: center; }

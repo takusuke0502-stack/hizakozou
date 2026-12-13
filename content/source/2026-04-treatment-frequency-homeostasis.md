@@ -1,5 +1,6 @@
 ---
 title: どのくらい通えばいい？膝痛の通院ペースを決めるときに
+seoTitle: 膝痛で整体に通う頻度の決め方
 slug: treatment-frequency-homeostasis
 date: 2026-04-08
 updatedDate: 2026-10-25

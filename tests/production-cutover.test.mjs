@@ -18,7 +18,7 @@ for(const file of pages) {
   assert(html.includes(`property="og:url" content="${url}"`));
   const head=html.split('</head>')[0];assert.match(head,/src="\/scripts\/tracking-config\.js/);assert.match(head,/src="\/scripts\/tracking\.js/);
   const schemas=[...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m=>JSON.parse(m[1]));
-  assert(schemas.some(s=>['WebPage','MedicalWebPage'].includes(s['@type'])&&s.url===url));
+  assert(schemas.some(s=>(file==='symptoms/index.html' ? ['CollectionPage'] : ['WebPage','MedicalWebPage']).includes(s['@type'])&&s.url===url));
   if(file!=='index.html')assert(schemas.some(s=>s['@type']==='BreadcrumbList'));
   assert.equal((html.match(/<h1\b/g)||[]).length,1);
   const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);assert.equal(new Set(ids).size,ids.length,'duplicate IDs');
@@ -67,11 +67,11 @@ test('production symptom illustrations and safety sections are retained',()=>{
 function formHarness(response, values={}){
  const fields={};for(const key of ['name','email','phone','message','consent'])fields[`contact-${key}`]={value:{name:'テスト',email:'patient@example.test',phone:'',message:'相談内容',...values}[key]||'',checked:key==='consent',attributes:{},setAttribute(k,v){this.attributes[k]=v},focus(){this.focused=true}};
  for(const key of ['name','email','phone','message','consent'])fields[`contact-${key}-error`]={textContent:''};
- const status={textContent:''},button={disabled:false,setAttribute(){},removeAttribute(){}};let handler,reset=false,calls=[];
+ const status={textContent:''},button={disabled:false,setAttribute(){},removeAttribute(){}};let handler,reset=false,calls=[],events=[];
  const form={querySelector:()=>button,addEventListener:(_,fn)=>{handler=fn},reset:()=>{reset=true}};
  const document={getElementById:id=>id==='site-contact-form'?form:id==='contact-form-status'?status:fields[id]};
- vm.runInNewContext(read('scripts/site-contact.js'),{document,URLSearchParams,fetch:async(url,request)=>{calls.push({url,request});if(response instanceof Error)throw response;return {ok:response.httpOk!==false,headers:{get:()=>response.contentType||'application/json'},json:async()=>response.payload}}});
- return {submit:()=>handler({preventDefault(){}}),fields,status,button,calls,get reset(){return reset}};
+ vm.runInNewContext(read('scripts/site-contact.js'),{document,window:{hkTrackEvent:(name,params)=>events.push([name,{...params}])},URLSearchParams,fetch:async(url,request)=>{calls.push({url,request});if(response instanceof Error)throw response;return {ok:response.httpOk!==false,headers:{get:()=>response.contentType||'application/json'},json:async()=>response.payload}}});
+ return {submit:()=>handler({preventDefault(){}}),fields,status,button,calls,events,get reset(){return reset}};
 }
 test('contact validation blocks bad email and leaves patient data unsent',async()=>{
  const h=formHarness({payload:{ok:true,status:'success'}},{email:'invalid'});await h.submit();assert.equal(h.calls.length,0);assert.equal(h.reset,false);assert.equal(h.fields['contact-email'].attributes['aria-invalid'],'true');assert(h.fields['contact-email'].focused);
@@ -92,4 +92,47 @@ test('repeated submission is ignored while a request is in progress',async()=>{
 });
 test('preview form remains disabled and is separate from production form',()=>{
  assert.match(read('redesign/contact-form.js'),/const PREVIEW_ONLY = true/);assert.doesNotMatch(read('scripts/site-contact.js'),/PREVIEW_ONLY|試作ページ/);assert.match(read('index.html'),/id="site-contact-form"/);
+});
+
+test('contact success is counted once, without form data, and only after confirmation',async()=>{
+  const ok=formHarness({payload:{ok:true,status:'success'}});
+  await ok.submit();
+  assert.deepEqual(ok.events,[['contact_success',{content_group:'contact'}]]);
+  for(const response of [new Error('offline'),{payload:{ok:false}},{payload:{ok:true}}]){
+    const failed=formHarness(response);
+    await failed.submit();
+    assert.deepEqual(failed.events,[]);
+  }
+});
+
+test('sitemap uses canonical indexable URLs and editorial dates',()=>{
+ const entries=[...read('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>\s*<lastmod>(.*?)<\/lastmod>/g)];
+ const map=new Map(entries.map(([,url,date])=>[url,date]));
+ assert.equal(map.size,entries.length);
+ assert(!map.has(site+'/reservation.html'));
+ for(const [url,date] of map){
+  const html=read(fileFor(new URL(url)));
+  assert(html.includes('rel="canonical" href="'+url+'"'),url);
+  assert.doesNotMatch(html,/name="robots" content="[^"]*noindex/i,url);
+  const revised=html.match(/name="revised" content="([^"]+)"/)?.[1];
+  const modified=html.match(/"dateModified":\s*"([^"]+)"/)?.[1];
+  if(url!==site+'/blog/')assert.equal(modified||revised,date,url);
+  if(revised)assert.equal(revised,date,url);
+  assert(!/href="(?:\.\.\/)?index\.html"/.test(html),url);
+ }
+});
+test('article dates, authors, photos and booking links agree with the source',()=>{
+ const {posts}=JSON.parse(read('data/blog-posts.json'));
+ for(const post of posts){
+  const html=read('blog/posts/'+post.slug+'/index.html');
+  const schema=[...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+   .map(m=>JSON.parse(m[1])).find(item=>item['@type']==='BlogPosting');
+  assert.equal(schema.author.name,post.author,post.slug);
+  assert.equal(schema.author['@type'],'Person',post.slug);
+  assert(html.includes('class="column-author-photo"'));
+  const times=[...html.matchAll(/class="article-meta__date" datetime="([^"]+)"/g)].map(m=>m[1]);
+  assert.deepEqual(times,[...new Set([schema.datePublished,schema.dateModified])],post.slug);
+  assert.doesNotMatch(html,/href="\/reservation.html">初回/);
+  assert.doesNotMatch(html,/\*\*[^*<]+\*\*/);
+ }
 });

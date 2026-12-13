@@ -1,5 +1,8 @@
 ---
 title: 膝下が外を向くのはなぜ？膝の痛みと動き方のつながり
+seoTitle: 膝下が外を向く理由と膝の痛み
+author: 川上卓哉
+referencePreset: guide-knees
 slug: lower-leg-external-rotation-knee-pain
 date: 2026-04-03
 description: 膝のお皿とつま先の向きが違う、歩き始めや階段で膝が気になる。そんな方へ、太ももとすねのねじれ、股関節や足首とのつながりをお話しします。当院が動きを見ている理由と、日常で試せる工夫もご紹介します。

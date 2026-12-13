@@ -1,5 +1,8 @@
 ---
 title: 【健康コラム】お尻から太ももの裏がビリビリ…坐骨神経痛で確認したい腰・股関節・身体の使い方
+seoTitle: お尻から太ももの裏がしびれるとき
+author: 川上卓哉
+referencePreset: guide-leg
 slug: sciatica-root-cause
 date: 2026-06-11
 description: お尻から太ももの裏がビリビリする、薬や湿布を使ってもつらさが続く。そんなときに考えたい腰や股関節とのつながりと、当院の施術・運動療法についてお話しします。

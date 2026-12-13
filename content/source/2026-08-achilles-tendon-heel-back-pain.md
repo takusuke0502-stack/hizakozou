@@ -1,5 +1,6 @@
 ---
 title: 歩き始めにかかとの後ろが痛む｜アキレス腱で確認したいこと
+seoTitle: 歩き始めのかかとの痛みとアキレス腱
 slug: achilles-tendon-heel-back-pain
 date: 2026-08-12
 updatedDate: 2026-08-12

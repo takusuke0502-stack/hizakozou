@@ -1,5 +1,8 @@
 ---
 title: 寝ているときや運動中に突然…！筋肉が攣る原因と、今すぐできる対策
+seoTitle: 睡眠中や運動中に筋肉がつる理由と対処
+author: 川上卓哉
+referencePreset: guide-cramps
 slug: muscle-cramps-causes-and-relief
 date: 2026-04-13
 description: 夜中に足がつって目が覚める、運動中にふくらはぎが固まる。そんなつらさにつながる疲労や水分不足などの背景と、つったときの対応、毎日の工夫をお話しします。

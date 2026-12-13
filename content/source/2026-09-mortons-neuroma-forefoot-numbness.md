@@ -1,5 +1,6 @@
 ---
 title: 足指の付け根が痛い・しびれる｜モートン病と靴の確認ポイント
+seoTitle: 足指の付け根のしびれとモートン病
 slug: mortons-neuroma-forefoot-numbness
 date: 2026-08-13
 updatedDate: 2026-08-13

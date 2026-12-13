@@ -1,7 +1,7 @@
 # 脊柱管狭窄症で胸を張るとつらい｜姿勢を無理に正す前に
 - slug: spinal-stenosis-posture-chest-up
 - date: 2026-11-04
-- updated: 2026-11-04
+- updated: 2026-12-13
 - category: lower-back-pain
 - region: 柏市
 - status: publish
@@ -54,7 +54,8 @@ MSMメソッドでは、動きを妨げている筋肉・筋膜への手技、�
 
 ## 「まっすぐにしなきゃ」と頑張る前に
 姿勢の見た目が気になると、身体が出しているつらさより、「良い形」を優先してしまうことがあります。まずは、楽に過ごせる場面と、困っている場面を聞かせてください。そこから一緒に考えていきましょう。
-[脊柱管狭窄症について](/symptoms/spinal-stenosis.html)と、[歩くと脚がしびれるときの記事](/blog/posts/lumbar-spinal-stenosis-walking/)もご覧いただけます。相談を考えている方は、[初回の流れ・料金](/reservation.html)でご案内しています。
+[脊柱管狭窄症について](/symptoms/spinal-stenosis.html)と、[歩くと脚がしびれるときの記事](/blog/posts/lumbar-spinal-stenosis-walking/)もご覧いただけます。相談を考えている方は、[初回の流れ・料金](/#first-visit)でご案内しています。
+希望日時が決まっている方は、[Webで予約希望を送る](/reservation.html)こともできます。
 
 ## 参考資料
 - [日本整形外科学会：腰部脊柱管狭窄症（パンフレット）](https://www.joa.or.jp/public/sick/pdf/MO0013CKA.pdf)

@@ -1,5 +1,6 @@
 ---
 title: 骨の健康を考える食事｜カルシウムとビタミンDの基本
+seoTitle: 骨の健康とカルシウム・ビタミンD
 slug: calcium-vitamin-d-bone-health
 date: 2026-08-25
 updatedDate: 2026-08-25

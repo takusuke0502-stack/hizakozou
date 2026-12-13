@@ -1,5 +1,6 @@
 ---
 title: ストレッチを続けても体が硬い。強く伸ばす前に見直したいこと
+seoTitle: ストレッチを続けても体が硬いとき
 slug: stretch-not-working-tips
 date: 2026-04-13
 updated: 2026-10-24

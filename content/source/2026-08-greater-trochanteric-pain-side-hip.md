@@ -1,5 +1,6 @@
 ---
 title: 横向きで股関節の外側が痛む｜大転子部痛症候群とは
+seoTitle: 横向きで股関節の外側が痛むとき
 slug: greater-trochanteric-pain-side-hip
 date: 2026-08-09
 updatedDate: 2026-08-09

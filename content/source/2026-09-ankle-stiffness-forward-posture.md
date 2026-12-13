@@ -1,5 +1,6 @@
 ---
 title: 足首が動かしにくいと前かがみになる？｜立ち姿勢と首・肩の負担
+seoTitle: 足首の硬さと前かがみの姿勢
 slug: ankle-stiffness-forward-posture
 date: 2026-08-26
 updatedDate: 2026-08-26

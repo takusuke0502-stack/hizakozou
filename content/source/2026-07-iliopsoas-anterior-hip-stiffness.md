@@ -1,5 +1,6 @@
 ---
 title: 立ち上がりで脚の付け根が詰まる｜腸腰筋と股関節前面の動き
+seoTitle: 立つと脚の付け根が詰まるときと腸腰筋
 slug: iliopsoas-anterior-hip-stiffness
 date: 2026-07-22
 updatedDate: 2026-07-22

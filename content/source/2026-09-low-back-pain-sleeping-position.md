@@ -1,5 +1,6 @@
 ---
 title: 腰が痛いときの寝方｜横向き・仰向けで楽な姿勢を探すポイント
+seoTitle: 腰が痛いときの寝方｜横向きと仰向け
 slug: low-back-pain-sleeping-position
 date: 2026-09-05
 updatedDate: 2026-09-05

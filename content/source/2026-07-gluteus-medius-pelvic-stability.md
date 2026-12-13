@@ -1,5 +1,6 @@
 ---
 title: 歩くと身体が左右に揺れる｜中殿筋と骨盤の支え方
+seoTitle: 歩くと体が左右に揺れるときの中殿筋の働き
 slug: gluteus-medius-pelvic-stability
 date: 2026-07-24
 updatedDate: 2026-07-24

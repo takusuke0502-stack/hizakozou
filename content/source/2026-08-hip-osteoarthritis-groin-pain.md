@@ -1,5 +1,6 @@
 ---
 title: 脚の付け根が痛む｜変形性股関節症で気づきやすい生活の変化
+seoTitle: 変形性股関節症と脚の付け根の痛み
 slug: hip-osteoarthritis-groin-pain
 date: 2026-07-27
 updatedDate: 2026-07-27

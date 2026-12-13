@@ -1,5 +1,6 @@
 ---
 title: 階段の下りで膝が痛い。手すりを探してしまうときに
+seoTitle: 階段の下りで膝が痛いときの工夫
 slug: knee-pain-stairs-guide
 date: 2026-03-31
 updated: 2026-10-24

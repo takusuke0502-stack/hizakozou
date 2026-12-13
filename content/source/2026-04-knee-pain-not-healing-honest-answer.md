@@ -1,5 +1,6 @@
 ---
 title: 膝の痛みが続くときに。「もう良くならない」と決める前に
+seoTitle: 膝の痛みが続き、改善が不安な方へ
 author: 川上卓哉
 slug: knee-pain-not-healing-honest-answer
 date: 2026-04-03

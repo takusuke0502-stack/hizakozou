@@ -1,5 +1,6 @@
 ---
 title: 足をかばって歩くと首や肩もつらい？｜歩き方と上半身の力みを確認
+seoTitle: 足をかばって歩くと首や肩がつらいとき
 slug: protective-gait-neck-shoulder
 date: 2026-08-16
 updatedDate: 2026-08-16
@@ -37,6 +38,8 @@ draft: false
 「身体がゆがんでいる」と一言で決めず、立ったときと歩いたときの両方を見ます。荷物を持つ側、手すりを使う場面、痛みが出始めるまでの時間も手がかりです。
 
 ![歩行中の骨盤と上体の違いを示すイラスト](/image/blog/gluteus-medius-pelvic-stability/gluteus-medius-pelvic-stability-factors-1200.webp "骨盤と上体の傾きは歩く場面によって変わります。見た目だけで原因を判断しません。")
+
+すでに側弯症といわれた方は、[側弯症と肩の高さの違い](/symptoms/scoliosis.html)についてもご覧ください。
 
 ## いつもの外出で、気づいたことをメモしておきましょう
 

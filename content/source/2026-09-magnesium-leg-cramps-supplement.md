@@ -1,5 +1,6 @@
 ---
 title: こむら返りとマグネシウム｜サプリを飲む前に知りたいこと
+seoTitle: こむら返りとマグネシウムのサプリ
 slug: magnesium-leg-cramps-supplement
 date: 2026-08-28
 updatedDate: 2026-08-28

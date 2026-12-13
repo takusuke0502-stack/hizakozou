@@ -1,5 +1,6 @@
 ---
 title: 長く座るとお尻の奥が痛む｜梨状筋だけで決めない理由
+seoTitle: 長く座るとお尻の奥が痛むときと梨状筋
 slug: piriformis-deep-buttock-pain
 date: 2026-08-09
 updatedDate: 2026-08-09

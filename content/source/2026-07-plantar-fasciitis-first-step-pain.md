@@ -1,5 +1,6 @@
 ---
 title: 朝の一歩目にかかとが痛い｜足底腱膜炎で記録したい負担の変化
+seoTitle: 朝の一歩目のかかとの痛みと足底腱膜炎
 slug: plantar-fasciitis-first-step-pain
 date: 2026-07-25
 updatedDate: 2026-07-25

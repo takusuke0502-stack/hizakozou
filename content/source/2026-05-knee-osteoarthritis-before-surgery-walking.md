@@ -1,5 +1,6 @@
 ---
 title: 変形性膝関節症と言われた方へ｜手術の相談と歩き方の見直し
+seoTitle: 変形性膝関節症の手術相談と歩き方
 slug: knee-osteoarthritis-before-surgery-walking
 date: 2026-05-04
 updatedDate: 2026-07-18

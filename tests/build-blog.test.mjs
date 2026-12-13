@@ -255,6 +255,7 @@ test("buildPostContent adds the author review block to normal articles near the 
     description: "通常記事にも執筆者情報を表示します。",
     lead: "通常記事のリード文です。",
     slug: "normal-author-footer-check",
+    reviewedDate: "2026-04-20",
     eyecatch: "/image/knee-symptom.webp",
     date: "2026-04-01",
     updatedDate: "2026-04-20",
@@ -429,7 +430,7 @@ test("Phase 4 expands the eight short articles with reviewed sources and context
     const publishedInternalLinks = generatedBody.match(/href="\/(?:blog\/posts|symptoms)\//g) ?? [];
 
     assert.match(source, /^layout: readable-v3$/m, `${slug} should use readable-v3`);
-    assert.match(source, /^updatedDate: 2026-07-18$/m, `${slug} should expose the revision date`);
+    assert.match(source, slug === "knee-medial-pain-difference" ? /^updatedDate: 2026-12-13$/m : /^updatedDate: 2026-07-18$/m, `${slug} should expose the revision date`);
     assert.match(source, /^reviewedDate: 2026-07-18$/m, `${slug} should expose the review date`);
     assert.match(source, new RegExp(`^referencePreset: ${referencePreset}$`, "m"));
     assert.ok(plainBody.length >= 1500 && plainBody.length <= 3000, `${slug} should meet the article length target`);
@@ -685,7 +686,7 @@ test("symptom related navigation is specific to the current body area", () => {
   assert.match(shoulderOutput, /href="thoracic-outlet\.html"/);
   assert.doesNotMatch(shoulderOutput, /href="shoulder-stiffness\.html"/);
   assert.doesNotMatch(shoulderOutput, /href="knee-osteoarthritis\.html"/);
-  assert.match(shoulderOutput, /href="index\.html"[^>]*>[\s\S]*すべての症状を見る/);
+  assert.match(shoulderOutput, /href="\/symptoms\/"[^>]*>[\s\S]*すべての症状を見る/);
 
   const lowerBackOutput = normalizeSymptomPageDesign(html, site, {
     fileName: "lower-back-pain.html"
@@ -740,7 +741,7 @@ test("symptom related navigation stays compact on every configured page", () => 
 
     assert.ok(cardCount >= 3 && cardCount <= 4, `${fileName} should show 3-4 related pages`);
     assert.doesNotMatch(relatedSection, new RegExp(`href="${fileName.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}"`));
-    assert.match(relatedSection, /class="related-symptoms__all-link" href="index\.html"/);
+    assert.match(relatedSection, /class="related-symptoms__all-link" href="\/symptoms\/"/);
   }
 });
 

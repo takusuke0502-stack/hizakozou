@@ -1,5 +1,6 @@
 ---
 title: 片側の腰・お尻が痛む｜仙腸関節周辺で確認したい動作
+seoTitle: 片側の腰・お尻の痛みと仙腸関節
 slug: sacroiliac-joint-buttock-pain
 date: 2026-08-04
 updatedDate: 2026-08-04

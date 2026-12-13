@@ -34,6 +34,40 @@ const ARTICLE_REVIEWER = {
 };
 const FIRST_VISIT = CLINIC_FACTS.firstVisit;
 const ARTICLE_REFERENCE_PRESETS = {
+  "guide-movement": [
+    { label: "NHS｜膝痛と受診の目安（英語）", url: "https://www.nhs.uk/symptoms/knee-pain/" },
+    { label: "NHS｜腰痛と受診の目安（英語）", url: "https://www.nhs.uk/conditions/back-pain/" }
+  ],
+  "guide-knees": [
+    { label: "NHS｜膝痛と受診の目安（英語）", url: "https://www.nhs.uk/symptoms/knee-pain/" },
+    { label: "日本整形外科学会｜変形性膝関節症", url: "https://www.joa.or.jp/public/sick/condition/knee_osteoarthritis.html" }
+  ],
+  "guide-hip": [
+    { label: "NHS｜成人の股関節痛と受診の目安（英語）", url: "https://www.nhs.uk/symptoms/hip-pain/" },
+    { label: "日本整形外科学会｜変形性股関節症", url: "https://www.joa.or.jp/public/sick/condition/hip_osteoarthritis.html" }
+  ],
+  "guide-itband": [
+    { label: "クリーブランド・クリニック｜腸脛靭帯症候群（英語）", url: "https://my.clevelandclinic.org/health/diseases/21967-iliotibial-band-syndrome" },
+    { label: "NHS｜膝痛と受診の目安（英語）", url: "https://www.nhs.uk/symptoms/knee-pain/" }
+  ],
+  "guide-baker": [
+    { label: "NHS｜ベーカー嚢腫（英語）", url: "https://www.nhs.uk/conditions/bakers-cyst/" },
+    { label: "NHS｜膝痛と受診の目安（英語）", url: "https://www.nhs.uk/symptoms/knee-pain/" }
+  ],
+  "guide-leg": [
+    { label: "NHS｜坐骨神経痛と受診の目安（英語）", url: "https://www.nhs.uk/conditions/sciatica/" },
+    { label: "日本整形外科学会｜腰椎椎間板ヘルニア", url: "https://www.joa.or.jp/public/sick/condition/lumbar_disc_herniation.html" }
+  ],
+  "guide-back": [
+    { label: "NHS｜腰痛と受診の目安（英語）", url: "https://www.nhs.uk/conditions/back-pain/" }
+  ],
+  "guide-cramps": [
+    { label: "NHS｜こむら返り（英語）", url: "https://www.nhs.uk/conditions/leg-cramps/" }
+  ],
+  "guide-pes": [
+    { label: "米国整形外科学会｜鵞足滑液包炎（英語）", url: "https://orthoinfo.aaos.org/en/diseases--conditions/pes-anserine-knee-tendon-bursitis/" },
+    { label: "NHS｜膝痛と受診の目安（英語）", url: "https://www.nhs.uk/symptoms/knee-pain/" }
+  ],
   "elbow-pain": [
     {
       label: "日本整形外科学会 テニス肘（上腕骨外側上顆炎）",
@@ -2007,7 +2041,7 @@ async function updateSitemap(site, posts) {
       changefreq: "weekly",
       priority: "0.9"
     },
-    ...await Promise.all(["staff.html", "voices.html", "access.html", "msm.html", "news.html", "privacy.html", "faq.html", "reservation.html"].map(async (file) => ({
+    ...await Promise.all(["staff.html", "voices.html", "access.html", "msm.html", "news.html", "privacy.html", "faq.html"].map(async (file) => ({
       loc: `${siteRoot}/${file}`, lastmod: await getFileLastmod(path.join(rootDir, file)), changefreq: "monthly", priority: "0.7"
     }))),
     ...postEntries,
@@ -2332,7 +2366,7 @@ function upsertSymptomReviewerStructuredData(html) {
       "name": "川上卓哉",
       "jobTitle": "柔道整復師"
     },
-    "dateModified": "2026-06-23"
+    "dateModified": "${getRevisionDate(html)}"
   }
   </script>
   ${endMarker}`;
@@ -2571,7 +2605,7 @@ function buildRelatedSymptomsNavigation(config = {}) {
 ${cards}
         </div>
         <div class="related-symptoms__all">
-          <a class="related-symptoms__all-link" href="index.html">すべての症状を見る <span aria-hidden="true">›</span></a>
+          <a class="related-symptoms__all-link" href="/symptoms/">すべての症状を見る <span aria-hidden="true">›</span></a>
         </div>
       </div>
     </section>`;
@@ -2872,7 +2906,7 @@ function normalizePost(post, site, categoryMap) {
     layout: normalizeArticleLayoutForRendering(post),
     author: post.author || "",
     reviewer: post.reviewer || ARTICLE_REVIEWER.name,
-    reviewedDate: post.reviewedDate || post.updatedDate || post.date,
+    reviewedDate: post.reviewedDate || "",
     referencePreset: post.referencePreset || "",
     parentSymptom: post.parentSymptom || "",
     relatedSlugs: Array.isArray(post.relatedSlugs) ? post.relatedSlugs : [],
@@ -2997,7 +3031,7 @@ function buildPostSeo(site, post) {
   ].filter(Boolean).join("\n  ");
 
   return [
-    `<title>${escapeHtml(post.title)} | ${escapeHtml(site.name)}</title>`,
+    `<title>${escapeHtml(post.seoTitle || post.title)}｜${escapeHtml(site.name)}</title>`,
     `<meta name="description" content="${escapeHtml(post.description)}">`,
     `<meta name="robots" content="${robots}">`,
     `<link rel="canonical" href="${canonical}">`,
@@ -3014,6 +3048,24 @@ function buildPostSeo(site, post) {
     `<meta name="twitter:image" content="${absoluteUrl(site.url, post.eyecatch)}">`,
     schemas
   ].join("\n  ");
+}
+
+function articleCoverPicture(options) {
+  const picture = renderResponsivePicture(options);
+  if (options.src?.endsWith("-1200.webp")) return picture;
+  const attributes = articleImageCandidates(options.src, "(max-width: 767px) 92vw, 720px");
+  return attributes ? picture.replace("<img ", `<img${attributes} fetchpriority="high" `) : picture;
+}
+
+function articleImageCandidates(src, sizes = "(max-width: 700px) 90vw, 380px") {
+  const standard = src?.endsWith("-1200.webp");
+  const legacy = src === "/image/knee-symptom.webp" || src === "/image/clinic-leg-treatment-hp.webp";
+  if (!standard && !legacy) return "";
+  const base = src.replace(/(-1200)?\.webp$/, "");
+  const originalWidth = src === "/image/clinic-leg-treatment-hp.webp" ? 1536 : 1200;
+  const small = standard ? 480 : 400;
+  const candidates = `${base}-${small}.webp ${small}w, ${base}-768.webp 768w, ${src} ${originalWidth}w`;
+  return ` srcset="${escapeHtml(candidates)}" sizes="${sizes}"`;
 }
 
 export function buildIndexContent(site, posts, categoryMap) {
@@ -3044,7 +3096,7 @@ export function buildIndexContent(site, posts, categoryMap) {
     <article class="article-list-item article-list-item--card">
       <a class="article-list-item__link" href="posts/${post.slug}/" data-blog-card data-category="${escapeHtml(post.category.slug)}" data-symptoms="${escapeHtml(symptomValues.join(" "))}" data-search="${escapeHtml(searchText)}">
         <div class="article-list-item__thumb">
-          <img src="..${post.eyecatch}" alt="${escapeHtml(post.heroAlt || post.title)}" loading="${index === 0 ? "eager" : "lazy"}" decoding="async"${index === 0 ? ' fetchpriority="high"' : ""} width="480" height="300">
+          <img src="..${post.eyecatch}"${articleImageCandidates(post.eyecatch)} alt="${escapeHtml(post.heroAlt || post.title)}" loading="${index === 0 ? "eager" : "lazy"}" decoding="async"${index === 0 ? ' fetchpriority="high"' : ""} width="480" height="300">
         </div>
         <div class="article-list-item__body">
           <div class="article-list-item__meta">
@@ -3136,6 +3188,7 @@ export function buildIndexContent(site, posts, categoryMap) {
 export function buildPostContent(site, post, relatedPosts) {
   const articleSections = enrichSections(Array.isArray(post.sections) ? post.sections : []).map((section, index) => ({
     ...section,
+    className: section.heading === "比較方法" ? "article-comparison" : section.className,
     id: `section-${index + 1}`
   }));
   const isReadableLayout = isReadableArticle(post);
@@ -3240,7 +3293,7 @@ export function buildPostContent(site, post, relatedPosts) {
         </nav>
         <article class="${heroClass}">
           <div class="article-card__hero">
-            ${renderResponsivePicture({
+            ${articleCoverPicture({
               src: post.eyecatch,
               alt: post.heroAlt || post.title,
               loading: "eager",
@@ -3253,7 +3306,8 @@ export function buildPostContent(site, post, relatedPosts) {
           <div class="article-card__body article-card__body--post">
             <div class="article-meta">
               <span class="pill">${escapeHtml(post.category.name)}</span>
-              <time class="article-meta__date" datetime="${escapeHtml(post.updatedDate || post.date)}">${escapeHtml(formatJapaneseDate(post.updatedDate || post.date))}</time>
+              <time class="article-meta__date" datetime="${escapeHtml(post.date)}">公開日 ${escapeHtml(formatJapaneseDate(post.date))}</time>
+              ${post.updatedDate && post.updatedDate !== post.date ? `<time class="article-meta__date" datetime="${escapeHtml(post.updatedDate)}">更新日 ${escapeHtml(formatJapaneseDate(post.updatedDate))}</time>` : ""}
             </div>
             <h1>${escapeHtml(post.title)}</h1>
             <p class="article-lead">${renderInlineText(heroLeadText)}</p>
@@ -3343,12 +3397,13 @@ function buildArticleTrustPanel(site, post) {
                 <a href="${escapeHtml(reference.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(reference.label)} <span aria-hidden="true">↗</span></a>
               </li>`)
     .join("");
-  const reviewedDate = post.reviewedDate || post.updatedDate || post.date;
-  const reviewerName = post.reviewer || ARTICLE_REVIEWER.name;
+  const reviewedDate = post.reviewedDate || "";
+  const reviewerName = post.author || post.reviewer || ARTICLE_REVIEWER.name;
   const panelClass = ["article-trust-panel", referenceItems ? "" : "article-trust-panel--simple"].filter(Boolean).join(" ");
   const referencesHtml = referenceItems ? `
             <div class="article-trust-panel__references">
               <h3>参考情報</h3>
+              ${post.referencePreset?.startsWith("guide-") ? "<p>資料確認日：2026年12月13日。症状や受診の目安についての一般的な資料です。当院の施術の説明は、院での取り組みを紹介しています。</p>" : ""}
               <ul>
 ${referenceItems}
               </ul>
@@ -3358,8 +3413,10 @@ ${referenceItems}
             <div class="article-trust-panel__review">
               <p class="eyebrow">Author / Review</p>
               <h2 id="article-trust-panel-title">執筆者・確認日</h2>
+              <img class="column-author-photo" src="/image/director-kawakami-profile-160.webp" width="80" height="107" alt="整体院ひざこぞう院長 川上卓哉" loading="lazy">
               <p class="article-trust-panel__name">${escapeHtml(reviewerName)} <span>${escapeHtml(ARTICLE_REVIEWER.qualification)}</span></p>
-              <p class="article-trust-panel__date">内容確認日：${escapeHtml(formatJapaneseDate(reviewedDate))}</p>
+              <p>柏市の整体院ひざこぞう院長。膝や腰などの相談を受け、整体と運動療法を行っています。記事は院長の原案をもとに、文章の整理にAIを使用しています。</p>
+              ${reviewedDate ? `<p class="article-trust-panel__date">内容確認日：${escapeHtml(formatJapaneseDate(reviewedDate))}</p>` : ""}
               <a class="text-link text-link--block" href="${escapeHtml(ARTICLE_REVIEWER.profileUrl)}">代表の経歴・資格を見る</a>
             </div>${referencesHtml}
           </section>`;
@@ -3401,7 +3458,7 @@ function buildReadableRelatedArticlesSection(relatedPosts, { textOnly = false } 
           ${relatedPosts.map((item) => `
             <a class="readable-related-card" href="../${item.slug}/">
               <span class="readable-related-card__thumb">
-                <img src="../../..${item.eyecatch}" alt="${escapeHtml(item.title)}" loading="lazy" decoding="async" width="640" height="640">
+                <img src="../../..${item.eyecatch}"${articleImageCandidates(item.eyecatch)} alt="${escapeHtml(item.title)}" loading="lazy" decoding="async" width="640" height="640">
               </span>
               <span class="readable-related-card__body">
                 <span class="readable-related-card__meta">
@@ -3669,7 +3726,6 @@ function renderResponsivePicture({ src, alt, loading, width, height, fetchPriori
 
 function buildArticleSchema(site, post) {
   const references = getArticleReferences(post);
-  const hasReadableReview = isReadableArticle(post);
   return `<script type="application/ld+json">${JSON.stringify({
     "@context": "https://schema.org",
     "@type": "BlogPosting",
@@ -3684,22 +3740,19 @@ function buildArticleSchema(site, post) {
       ...(Array.isArray(post.tags) ? post.tags : [])
     ].filter(Boolean),
     author: post.author
-      ? { "@type": "Person", name: post.author, url: absoluteUrl(site.url, ARTICLE_REVIEWER.profileUrl) }
+      ? {
+          "@type": "Person", name: post.author, url: absoluteUrl(site.url, ARTICLE_REVIEWER.profileUrl),
+          "@id": absoluteUrl(site.url, "/staff.html#director"),
+          image: absoluteUrl(site.url, "/image/director-kawakami-profile-768.webp"),
+          jobTitle: "柔道整復師"
+        }
       : { "@type": "Organization", name: site.author },
-    ...(hasReadableReview ? {
-      reviewedBy: {
-        "@type": "Person",
-        name: post.reviewer || ARTICLE_REVIEWER.name,
-        jobTitle: ARTICLE_REVIEWER.qualification,
-        url: absoluteUrl(site.url, ARTICLE_REVIEWER.profileUrl)
-      },
-      citation: references.map((reference) => reference.url)
-    } : {}),
+    ...(references.length ? { citation: references.map((reference) => reference.url) } : {}),
     publisher: {
       "@type": "Organization",
       "@id": absoluteUrl(site.url, "#medicalbusiness"),
       name: site.publisherName,
-      logo: { "@type": "ImageObject", url: absoluteUrl(site.url, site.ogImage) }
+      logo: { "@type": "ImageObject", url: absoluteUrl(site.url, "/favicon.svg") }
     },
     mainEntityOfPage: `${trimTrailingSlash(site.url)}${post.url}`
   })}</script>`;
@@ -3828,8 +3881,16 @@ function formatJapaneseDate(value) {
 }
 
 async function getFileLastmod(filePath) {
-  const stats = await fs.stat(filePath);
-  return formatSitemapDate(stats.mtime);
+  return getRevisionDate(await fs.readFile(filePath, "utf8"), filePath);
+}
+
+// The checkout time changes on every deploy. Only advance revised for material page changes.
+function getRevisionDate(html, filePath = "symptom page") {
+  const date = html.match(/<meta name="revised" content="(\d{4}-\d{2}-\d{2})">/)?.[1];
+  if (!date || !Number.isFinite(Date.parse(date)) || new Date(date).toISOString().slice(0, 10) !== date) {
+    throw new Error(`Missing or invalid revision date: ${filePath}`);
+  }
+  return date;
 }
 
 function formatSitemapDate(value) {

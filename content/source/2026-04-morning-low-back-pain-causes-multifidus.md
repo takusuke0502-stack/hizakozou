@@ -1,5 +1,8 @@
 ---
 title: 朝起きると腰が痛いのはなぜ？原因分析と負担を減らす3ステップ｜柏市の整体院ひざこぞう
+seoTitle: 朝起きると腰が痛い理由と負担の減らし方
+author: 川上卓哉
+referencePreset: guide-back
 slug: morning-low-back-pain-causes-multifidus
 date: 2026-04-03
 description: 布団から起きる瞬間に腰が痛い、動き始めるまでが怖い。朝の腰痛で気になる多裂筋や姿勢、痛みへの不安との関係についてお話しします。当院で行う施術と、小さく動く練習、家で無理をしないための考え方もご紹介します。

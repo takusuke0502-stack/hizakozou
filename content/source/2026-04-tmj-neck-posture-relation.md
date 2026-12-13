@@ -1,5 +1,6 @@
 ---
 title: 顎関節症はあごだけの問題？首こり・姿勢との付き合い方
+seoTitle: 顎関節症と首こり・姿勢の関係
 slug: tmj-neck-posture-relation
 date: 2026-04-18
 updatedDate: 2026-07-18

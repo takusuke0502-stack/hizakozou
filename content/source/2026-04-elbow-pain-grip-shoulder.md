@@ -1,5 +1,6 @@
 ---
 title: 肘の痛みが長引く理由｜握り方・肩甲骨・首まで確認するわけ
+seoTitle: 肘の痛みと握り方・肩甲骨・首の関係
 slug: elbow-pain-grip-shoulder
 date: 2026-04-18
 updatedDate: 2026-07-18

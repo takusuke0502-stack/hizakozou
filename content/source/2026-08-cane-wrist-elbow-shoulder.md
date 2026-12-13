@@ -1,5 +1,6 @@
 ---
 title: 杖を使うと手首・肘・肩がつらい｜高さと持ち方で確認したいこと
+seoTitle: 杖で手首や肩が痛むときの高さと持ち方
 slug: cane-wrist-elbow-shoulder
 date: 2026-08-21
 updatedDate: 2026-08-21

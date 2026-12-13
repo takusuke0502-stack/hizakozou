@@ -1,5 +1,6 @@
 ---
 title: 歩くと脚がしびれ、休むとまた歩ける｜腰部脊柱管狭窄症で確認したいこと
+seoTitle: 歩くと脚がしびれる腰部脊柱管狭窄症
 slug: lumbar-spinal-stenosis-walking
 date: 2026-07-24
 updatedDate: 2026-07-24

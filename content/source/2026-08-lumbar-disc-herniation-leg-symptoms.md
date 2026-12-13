@@ -1,5 +1,6 @@
 ---
 title: 前かがみで脚まで響く｜腰椎椎間板ヘルニアで受診を急ぎたい変化
+seoTitle: 腰椎椎間板ヘルニアで脚まで響くとき
 slug: lumbar-disc-herniation-leg-symptoms
 date: 2026-07-29
 updatedDate: 2026-07-29

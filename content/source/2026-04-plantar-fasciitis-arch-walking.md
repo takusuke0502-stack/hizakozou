@@ -1,5 +1,7 @@
 ---
 title: 足底筋膜炎でかかとが痛いときに見直したい足裏アーチと歩き方
+seoTitle: 足底筋膜炎とかかとの痛み、歩き方の工夫
+author: 川上卓哉
 slug: plantar-fasciitis-arch-walking
 date: 2026-04-18
 updatedDate: 2026-06-24

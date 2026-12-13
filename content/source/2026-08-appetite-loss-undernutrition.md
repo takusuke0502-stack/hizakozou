@@ -1,5 +1,6 @@
 ---
 title: 食欲が落ちて足腰の力も気になる｜高齢期に確認したい低栄養のサイン
+seoTitle: 高齢期の食欲低下と足腰の力が気になるとき
 slug: appetite-loss-undernutrition
 date: 2026-08-23
 updatedDate: 2026-08-23

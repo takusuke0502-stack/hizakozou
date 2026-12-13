@@ -1,5 +1,6 @@
 ---
 title: 太ももの前が痛い・しびれる｜大腿神経痛で確認したいこと
+seoTitle: 太ももの前の痛み・しびれと大腿神経痛
 slug: femoral-neuralgia
 date: 2026-07-18
 updatedDate: 2026-07-18

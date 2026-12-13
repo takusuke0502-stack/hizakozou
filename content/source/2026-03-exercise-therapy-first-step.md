@@ -1,5 +1,6 @@
 ---
 title: 運動が苦手でも大丈夫？膝や腰が痛い方の最初の一歩
+seoTitle: 膝や腰が痛い方の運動療法の始め方
 slug: exercise-therapy-first-step
 date: 2026-03-31
 updatedDate: 2026-10-25

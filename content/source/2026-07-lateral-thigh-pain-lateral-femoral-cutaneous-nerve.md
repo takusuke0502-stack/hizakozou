@@ -1,5 +1,6 @@
 ---
 title: 太ももの外側が痛い・しびれる｜大腿外側皮神経との関係
+seoTitle: 太ももの外側のしびれと大腿外側皮神経
 slug: lateral-thigh-pain-lateral-femoral-cutaneous-nerve
 date: 2026-07-18
 updatedDate: 2026-07-18

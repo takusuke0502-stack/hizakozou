@@ -1,5 +1,6 @@
 ---
 title: 内くるぶしから足裏がしびれる｜足根管症候群で確認したいこと
+seoTitle: 内くるぶしから足裏のしびれと足根管症候群
 slug: tarsal-tunnel-sole-numbness
 date: 2026-07-23
 updatedDate: 2026-07-23

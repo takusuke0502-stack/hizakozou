@@ -1,5 +1,8 @@
 ---
 title: 柏市で歩き始めに膝が痛い方へ｜立ち上がりでつらい膝痛の見方
+seoTitle: 歩き始めに膝が痛いときの立ち上がり方
+author: 川上卓哉
+referencePreset: guide-knees
 slug: walking-start-knee-pain-cause
 date: 2026-04-03
 updatedDate: 2026-04-20

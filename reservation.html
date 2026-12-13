@@ -9,7 +9,7 @@
   <link rel="canonical" href="https://hizakozou.jp/reservation.html">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="apple-touch-icon" href="favicon.svg">
-  <link rel="preload" href="image/clinic-leg-treatment-hp.webp" as="image" fetchpriority="high">
+  <link rel="preload" href="image/clinic-leg-treatment-hp.webp" imagesrcset="/image/clinic-leg-treatment-hp-400.webp 400w, /image/clinic-leg-treatment-hp-768.webp 768w, /image/clinic-leg-treatment-hp.webp 1536w" imagesizes="(max-width: 720px) 94vw, 560px" as="image" fetchpriority="high">
   <link rel="stylesheet" href="styles/reservation.css?v=20260830">
   <script src="scripts/top-icons.js" defer></script>
   <script src="/scripts/tracking-config.js?v=20260624" defer></script>
@@ -19,7 +19,7 @@
 <body>
   <header class="reserve-header">
     <div class="reserve-shell reserve-header__inner">
-      <a class="reserve-brand" href="index.html" aria-label="整体院ひざこぞう トップページへ">
+      <a class="reserve-brand" href="/" aria-label="整体院ひざこぞう トップページへ">
         <img src="image/hizakozou-logo-option2-mark.webp" width="160" height="160" alt="" decoding="async">
         <span>
           <small>柏市の足腰専門整体院</small>
@@ -44,7 +44,7 @@
           </ul>
         </div>
         <figure class="reserve-hero__photo">
-          <img src="image/clinic-leg-treatment-hp.webp" width="1536" height="1024" alt="整体院ひざこぞうで足腰の状態を確認している様子" fetchpriority="high" decoding="async">
+          <img srcset="/image/clinic-leg-treatment-hp-400.webp 400w, /image/clinic-leg-treatment-hp-768.webp 768w, /image/clinic-leg-treatment-hp.webp 1536w" sizes="(max-width: 720px) 94vw, 560px" src="image/clinic-leg-treatment-hp.webp" width="1536" height="1024" alt="整体院ひざこぞうで足腰の状態を確認している様子" fetchpriority="high" decoding="async">
         </figure>
       </div>
     </section>
@@ -53,6 +53,7 @@
       <div class="reserve-shell">
         <div class="reserve-heading">
           <h2 id="choice-title">ご予約方法をお選びください</h2>
+          <p>初回は約90分です。初回キャンペーン料金は1,980円（税込）、通常料金は10,000円です。<br><a href="/#first-visit"><u>初回の流れ・料金を確認する</u></a></p>
           <span>ご都合やご希望に合わせて、3つの方法からお選びいただけます。<br>はじめての方も安心してご利用ください。</span>
         </div>
 
@@ -188,6 +189,7 @@
                 </div>
               </fieldset>
 
+              <p>送信前に<a href="/privacy.html" target="_blank" rel="noopener"><u>個人情報の取り扱い（別タブ）</u></a>をご確認ください。</p>
               <label class="reserve-consent" for="consent">
                 <input id="consent" type="checkbox" required>
                 <span>入力した情報が、予約確認とご連絡のために使用されることに同意します。</span>
@@ -206,7 +208,7 @@
               <i data-lucide="check-circle-2" aria-hidden="true"></i>
               <h3>予約希望を受け付けました</h3>
               <p>内容を確認後、当院から折り返しご連絡します。まだ予約確定ではありませんので、返信をお待ちください。</p>
-              <a href="index.html">トップページへ戻る</a>
+              <a href="/">トップページへ戻る</a>
             </div>
           </div>
         </div>
@@ -224,7 +226,7 @@
           <div><dt><i data-lucide="calendar" aria-hidden="true"></i>変更・キャンセル</dt><dd>変更が必要になった場合は、分かり次第LINEまたは電話でご連絡ください。</dd></div>
         </dl>
         <div class="reserve-reassurance">
-          <img src="image/director-kawakami-profile-480.webp" width="480" height="640" alt="整体院ひざこぞう代表 川上卓哉" loading="lazy" decoding="async">
+          <img src="image/director-kawakami-profile-480.webp" srcset="/image/director-kawakami-profile-160.webp 160w, /image/director-kawakami-profile-480.webp 480w" sizes="160px" width="480" height="640" alt="整体院ひざこぞう代表 川上卓哉" loading="lazy" decoding="async">
           <div><h2>まずは、いま困っていることをお聞かせください</h2><p>予約するか迷っている段階でも大丈夫です。整体院で対応できることと、医療機関への相談を優先した方がよいことを、状態に合わせてお伝えします。</p></div>
         </div>
       </div>
@@ -237,7 +239,7 @@
       <div><strong>受付時間</strong><p>9:00〜19:00<br>定休日：日曜日／完全予約制</p></div>
       <div><strong>アクセス</strong><p>柏駅西口から徒歩約8分<br><a href="access.html">写真付きの道順を見る</a></p></div>
     </div>
-    <p class="reserve-footer__copy">© 整体院ひざこぞう</p>
+    <p class="reserve-footer__copy"><a href="/privacy.html">個人情報の取り扱い</a>　© 整体院ひざこぞう</p>
   </footer>
 </body>
 </html>

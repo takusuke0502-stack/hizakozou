@@ -1,5 +1,8 @@
 ---
 title: 股関節が硬いと膝や腰までつらくなる？身体の動きから考える負担のつながり
+seoTitle: 股関節の硬さと膝痛・腰痛のつながり
+author: 川上卓哉
+referencePreset: guide-hip
 slug: hip-stiffness-knee-low-back-pain-relation
 date: 2026-04-03
 description: 膝をかばっていたら腰まで重い、股関節の硬さも気になる。そんな方へ、股関節・膝・腰が一緒に動くときの負担についてお話しします。当院の見方と、立ち上がりや座り方で考えたい工夫をご紹介します。
