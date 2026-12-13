@@ -58,10 +58,10 @@
 ![院内で普段の生活や困っている動作について話を伺う様子](/image/flow-plan-consultation-768.webp "実際の院内写真です。写真は問診の様子で、靴の専門的な計測やインソールの作製を示すものではありません。")
 
 ## 参考資料
-資料確認：2026年10月31日。一般的な情報であり、個別の診断や、靴・インソールの処方に代わるものではありません。
+資料確認：2026年10月31日。感染性関節炎の資料は2026年12月13日に差し替えました。一般的な情報であり、個別の診断や、靴・インソールの処方に代わるものではありません。
 - [国立国際医療センター：靴の選び方](https://www.hosp.jihs.go.jp/s027/010/040/030/index.html)
 - [日本整形外科学会：変形性膝関節症](https://www.joa.or.jp/public/sick/condition/knee_osteoarthritis.html)
-- [済生会：化膿性関節炎](https://www.saiseikai.or.jp/medical/disease/pyogenic_arthritis/)
+- [英国NHS：感染性関節炎の症状と受診の目安（英語）](https://www.nhs.uk/conditions/septic-arthritis/)
 - [運動療法と靴の種類を比較した研究（2024年）](https://academic.oup.com/rheumap/article/8/4/rkae133/7852843)
 
 ## よくあるご質問

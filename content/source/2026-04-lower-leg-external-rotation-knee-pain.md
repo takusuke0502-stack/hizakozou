@@ -9,7 +9,7 @@ description: 膝のお皿とつま先の向きが違う、歩き始めや階段�
 category: 膝痛
 region: 柏市
 tags: 膝痛,下腿外旋,歩き始めの痛み,Joint by Joint Theory,DFL
-symptoms: 変形性膝関節症,膝の内側の痛み,O脚,膝のゆがみ,股関節の痛み
+symptoms: 変形性膝関節症,膝の内側の痛み,O脚,股関節の痛み
 heroImage: /image/knee-symptom-close.webp
 draft: false
 ---

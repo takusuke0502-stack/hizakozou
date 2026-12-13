@@ -114,4 +114,4 @@ MSMメソッドでは、動きを妨げている筋肉・筋膜への手技、�
 
 - [日本整形外科学会：腰部脊柱管狭窄症（パンフレット）](https://www.joa.or.jp/public/sick/pdf/MO0013CKA.pdf)
 - [日本脊髄外科学会：腰部脊柱管狭窄症](https://nsj-official.jp/general/diseasename/04_waist/youbu.html)
-- [順天堂大学医学部附属順天堂東京江東高齢者医療センター：脊椎疾患の説明](https://hosp-gmc.juntendo.ac.jp/topics/orthopaedic_surgery/270)
+- [日本整形外科学会：腰部脊柱管狭窄症（疾患情報）](https://www.joa.or.jp/public/sick/condition/lumbar_spinal_stenosis.html)

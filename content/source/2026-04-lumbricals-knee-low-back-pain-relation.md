@@ -2,7 +2,7 @@
 title: 意外と大事な足の指の筋肉「虫様筋」──膝痛・腰痛と深い関係があります
 seoTitle: 足の指の虫様筋と膝痛・腰痛の関係
 author: 川上卓哉
-referencePreset: guide-movement
+referencePreset: guide-foot-muscles
 slug: lumbricals-knee-low-back-pain-relation
 date: 2026-04-03
 description: 足の指の小さな筋肉「虫様筋」が、膝や腰とどうつながるのかをお話しします。足裏アーチ、地面からの反力、歩き方、体幹の安定まで、整体院ひざこぞうが土台から整える視点をわかりやすくお伝えします。一つの筋肉だけで原因を決めず、いつもの指の動きも見てみましょう。

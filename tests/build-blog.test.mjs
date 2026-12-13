@@ -408,7 +408,7 @@ test("Phase 4 expands the eight short articles with reviewed sources and context
     ["2026-04-frozen-shoulder-safe-movement.md", "frozen-shoulder-safe-movement", "frozen-shoulder", "日本整形外科学会 五十肩"],
     ["2026-04-shoulder-stiffness-posture-breathing.md", "shoulder-stiffness-posture-breathing", "shoulder-stiffness", "日本整形外科学会 肩こり"],
     ["2026-05-kashiwa-station-knee-pain-guide.md", "kashiwa-station-knee-pain-guide", "knee-pain", "日本整形外科学会 変形性膝関節症"],
-    ["2026-05-knee-medial-pain-difference.md", "knee-medial-pain-difference", "knee-pain", "日本整形外科学会 変形性膝関節症"],
+    ["2026-05-knee-medial-pain-difference.md", "knee-medial-pain-difference", "guide-medial-knee", "日本整形外科学会｜変形性膝関節症"],
     ["2026-05-knee-effusion-walking-guide.md", "knee-effusion-walking-guide", "knee-pain", "日本整形外科学会 変形性膝関節症"],
     ["2026-05-knee-osteoarthritis-before-surgery-walking.md", "knee-osteoarthritis-before-surgery-walking", "knee-pain", "日本整形外科学会 変形性膝関節症"]
   ];

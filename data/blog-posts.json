@@ -477,7 +477,7 @@
           "body": [
             "[日本整形外科学会：腰部脊柱管狭窄症（パンフレット）](https://www.joa.or.jp/public/sick/pdf/MO0013CKA.pdf)",
             "[日本脊髄外科学会：腰部脊柱管狭窄症](https://nsj-official.jp/general/diseasename/04_waist/youbu.html)",
-            "[順天堂大学医学部附属順天堂東京江東高齢者医療センター：脊椎疾患の説明](https://hosp-gmc.juntendo.ac.jp/topics/orthopaedic_surgery/270)"
+            "[日本整形外科学会：腰部脊柱管狭窄症（疾患情報）](https://www.joa.or.jp/public/sick/condition/lumbar_spinal_stenosis.html)"
           ],
           "listStyle": "check"
         }
@@ -757,10 +757,10 @@
         {
           "heading": "参考資料",
           "body": [
-            "資料確認：2026年10月31日。一般的な情報であり、個別の診断や装具の処方・調整に代わるものではありません。",
+            "資料確認：2026年10月31日。感染性関節炎の資料は2026年12月13日に差し替えました。一般的な情報であり、個別の診断や装具の処方・調整に代わるものではありません。",
             "- [日本整形外科学会：変形性膝関節症](https://www.joa.or.jp/public/sick/condition/knee_osteoarthritis.html)",
             "- [ザムスト：サポーターの使用に関するFAQ](https://www.zamst-online.jp/brand/faq/)",
-            "- [済生会：化膿性関節炎](https://www.saiseikai.or.jp/medical/disease/pyogenic_arthritis/)",
+            "- [英国NHS：感染性関節炎の症状と受診の目安（英語）](https://www.nhs.uk/conditions/septic-arthritis/)",
             "- [柔軟な膝装具と太ももの筋力の研究（2016年）](https://pubmed.ncbi.nlm.nih.gov/26556391/)",
             "- [10日間のギプス固定と筋力の研究（2001年）](https://pubmed.ncbi.nlm.nih.gov/11442454/)"
           ]
@@ -915,10 +915,10 @@
         {
           "heading": "参考資料",
           "body": [
-            "資料確認：2026年10月31日。一般的な情報であり、個別の診断や、靴・インソールの処方に代わるものではありません。",
+            "資料確認：2026年10月31日。感染性関節炎の資料は2026年12月13日に差し替えました。一般的な情報であり、個別の診断や、靴・インソールの処方に代わるものではありません。",
             "- [国立国際医療センター：靴の選び方](https://www.hosp.jihs.go.jp/s027/010/040/030/index.html)",
             "- [日本整形外科学会：変形性膝関節症](https://www.joa.or.jp/public/sick/condition/knee_osteoarthritis.html)",
-            "- [済生会：化膿性関節炎](https://www.saiseikai.or.jp/medical/disease/pyogenic_arthritis/)",
+            "- [英国NHS：感染性関節炎の症状と受診の目安（英語）](https://www.nhs.uk/conditions/septic-arthritis/)",
             "- [運動療法と靴の種類を比較した研究（2024年）](https://academic.oup.com/rheumap/article/8/4/rkae133/7852843)"
           ]
         }
@@ -5911,7 +5911,7 @@
         "knee-osteoarthritis-before-surgery-walking"
       ],
       "searchIntent": "膝の内側が痛むときに考えられる状態と受診目安を知りたい",
-      "referencePreset": "knee-pain",
+      "referencePreset": "guide-medial-knee",
       "readingTime": "約5分",
       "relatedSymptoms": [
         {
@@ -9404,7 +9404,7 @@
       "eyecatch": "/image/knee-pain.webp",
       "heroAlt": "膝の内側の痛みと伏在神経の関係｜神経由来の痛みという視点から考える",
       "author": "川上卓哉",
-      "referencePreset": "guide-knees",
+      "referencePreset": "guide-saphenous",
       "readingTime": "約6分",
       "relatedSymptoms": [
         {
@@ -9416,11 +9416,6 @@
           "label": "膝の内側の痛み",
           "href": "/symptoms/pes-anserine-bursitis.html",
           "description": "膝の内側から下にかけて痛みがある方へ。"
-        },
-        {
-          "label": "O脚・膝のゆがみ",
-          "href": "/symptoms/bowlegs-knee-pain.html",
-          "description": "膝の内側や脚のゆがみが気になる方へ。"
         },
         {
           "label": "O脚・膝のゆがみ",
@@ -10180,7 +10175,7 @@
       "eyecatch": "/image/sciatica-symptom.webp",
       "heroAlt": "坐骨神経痛と梨状筋の意外な関係｜お尻のしびれを「動き」から整える方法",
       "author": "川上卓哉",
-      "referencePreset": "guide-leg",
+      "referencePreset": "guide-piriformis",
       "readingTime": "約4分",
       "relatedSymptoms": [
         {
@@ -10476,7 +10471,7 @@
       "eyecatch": "/image/knee-symptom-wide.webp",
       "heroAlt": "意外と大事な足の指の筋肉「虫様筋」──膝痛・腰痛と深い関係があります",
       "author": "川上卓哉",
-      "referencePreset": "guide-movement",
+      "referencePreset": "guide-foot-muscles",
       "readingTime": "約5分",
       "relatedSymptoms": [
         {
@@ -10629,11 +10624,6 @@
           "label": "膝の内側の痛み",
           "href": "/symptoms/pes-anserine-bursitis.html",
           "description": "膝の内側から下にかけて痛みがある方へ。"
-        },
-        {
-          "label": "O脚・膝のゆがみ",
-          "href": "/symptoms/bowlegs-knee-pain.html",
-          "description": "膝の内側や脚のゆがみが気になる方へ。"
         },
         {
           "label": "O脚・膝のゆがみ",

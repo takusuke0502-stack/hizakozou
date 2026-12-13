@@ -18,7 +18,7 @@ parentSymptom: /symptoms/pes-anserine-bursitis.html
 relatedSlugs: pes-anserine-bursitis,knee-medial-pain-saphenous-nerve,knee-osteoarthritis-before-surgery-walking
 searchIntent: 膝の内側が痛むときに考えられる状態と受診目安を知りたい
 layout: readable-v3
-referencePreset: knee-pain
+referencePreset: guide-medial-knee
 draft: false
 ---
 

@@ -61,10 +61,10 @@
 階段や買い物でお困りの方は、[膝の痛みを当院で相談する流れ](/symptoms/knee-pain.html)もご覧ください。
 
 ## 参考資料
-資料確認：2026年10月31日。一般的な情報であり、個別の診断や装具の処方・調整に代わるものではありません。
+資料確認：2026年10月31日。感染性関節炎の資料は2026年12月13日に差し替えました。一般的な情報であり、個別の診断や装具の処方・調整に代わるものではありません。
 - [日本整形外科学会：変形性膝関節症](https://www.joa.or.jp/public/sick/condition/knee_osteoarthritis.html)
 - [ザムスト：サポーターの使用に関するFAQ](https://www.zamst-online.jp/brand/faq/)
-- [済生会：化膿性関節炎](https://www.saiseikai.or.jp/medical/disease/pyogenic_arthritis/)
+- [英国NHS：感染性関節炎の症状と受診の目安（英語）](https://www.nhs.uk/conditions/septic-arthritis/)
 - [柔軟な膝装具と太ももの筋力の研究（2016年）](https://pubmed.ncbi.nlm.nih.gov/26556391/)
 - [10日間のギプス固定と筋力の研究（2001年）](https://pubmed.ncbi.nlm.nih.gov/11442454/)
 

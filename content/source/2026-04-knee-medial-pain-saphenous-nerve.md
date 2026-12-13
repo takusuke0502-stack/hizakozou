@@ -2,14 +2,14 @@
 title: 膝の内側の痛みと伏在神経の関係｜神経由来の痛みという視点から考える
 seoTitle: 膝の内側の痛みと伏在神経の関係
 author: 川上卓哉
-referencePreset: guide-knees
+referencePreset: guide-saphenous
 slug: knee-medial-pain-saphenous-nerve
 date: 2026-04-08
 description: 膝の内側の痛みには「伏在神経（ふくざいしんけい）」が関わっていることがあります。鵞足炎や変形性膝関節症とは異なる神経由来の痛みについて、柏の整体院ひざこぞうの川上がお話しします。ジンジンする感じや皮膚の敏感さも、相談でそのまま伝えてください。
 category: 膝痛
 region: 柏市
 tags: 膝痛,膝の内側の痛み,伏在神経,神経痛
-symptoms: 変形性膝関節症,鵞足炎,O脚,膝のゆがみ
+symptoms: 変形性膝関節症,鵞足炎,O脚
 heroImage: /image/knee-pain.webp
 draft: false
 ---

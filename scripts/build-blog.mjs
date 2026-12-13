@@ -34,6 +34,29 @@ const ARTICLE_REVIEWER = {
 };
 const FIRST_VISIT = CLINIC_FACTS.firstVisit;
 const ARTICLE_REFERENCE_PRESETS = {
+  "guide-saphenous": [
+    { label: "StatPearls｜伏在神経の走行と感覚の分布（英語）", url: "https://www.ncbi.nlm.nih.gov/sites/books/NBK541045/" },
+    { label: "米国整形外科学会｜鵞足滑液包炎（英語）", url: "https://orthoinfo.aaos.org/en/diseases--conditions/pes-anserine-knee-tendon-bursitis/" },
+    { label: "NHS｜膝痛と受診の目安（英語）", url: "https://www.nhs.uk/symptoms/knee-pain/" },
+    { label: "日本整形外科学会｜変形性膝関節症", url: "https://www.joa.or.jp/public/sick/condition/knee_osteoarthritis.html" }
+  ],
+  "guide-foot-muscles": [
+    { label: "StatPearls｜虫様筋を含む足の筋肉とその働き（英語）", url: "https://www.ncbi.nlm.nih.gov/sites/books/NBK539705/" },
+    { label: "NHS｜膝痛と受診の目安（英語）", url: "https://www.nhs.uk/symptoms/knee-pain/" },
+    { label: "NHS｜腰痛と受診の目安（英語）", url: "https://www.nhs.uk/conditions/back-pain/" }
+  ],
+  "guide-piriformis": [
+    { label: "StatPearls｜梨状筋症候群（英語）", url: "https://www.ncbi.nlm.nih.gov/sites/books/NBK448172/" },
+    { label: "NHS｜坐骨神経痛と受診の目安（英語）", url: "https://www.nhs.uk/conditions/sciatica/" },
+    { label: "日本整形外科学会｜腰椎椎間板ヘルニア", url: "https://www.joa.or.jp/public/sick/condition/lumbar_disc_herniation.html" }
+  ],
+  "guide-medial-knee": [
+    { label: "米国整形外科学会｜鵞足滑液包炎（英語）", url: "https://orthoinfo.aaos.org/en/diseases--conditions/pes-anserine-knee-tendon-bursitis/" },
+    { label: "StatPearls｜伏在神経の走行と感覚の分布（英語）", url: "https://www.ncbi.nlm.nih.gov/sites/books/NBK541045/" },
+    { label: "日本整形外科学会｜変形性膝関節症", url: "https://www.joa.or.jp/public/sick/condition/knee_osteoarthritis.html" },
+    { label: "日本整形外科学会｜変形性ひざ関節症の運動療法", url: "https://www.joa.or.jp/public/pdf/knee_osteoarthritis.pdf" },
+    { label: "厚生労働省｜変形性ひざ関節症の人を対象にした運動プログラム", url: "https://www.mhlw.go.jp/content/000656473.pdf" }
+  ],
   "guide-movement": [
     { label: "NHS｜膝痛と受診の目安（英語）", url: "https://www.nhs.uk/symptoms/knee-pain/" },
     { label: "NHS｜腰痛と受診の目安（英語）", url: "https://www.nhs.uk/conditions/back-pain/" }
@@ -268,8 +291,8 @@ const ARTICLE_REFERENCE_PRESETS = {
       url: "https://www.joa.or.jp/public/sick/condition/hip_osteoarthritis.html"
     },
     {
-      label: "日本整形外科学会 変形性股関節症診療ガイドライン",
-      url: "https://www.joa.or.jp/topics/2023/files/osteoarthritis_treatment/guideline.pdf"
+      label: "日本整形外科学会・日本股関節学会｜変形性股関節症診療ガイドライン2024（Minds）",
+      url: "https://minds.jcqhc.or.jp/summary/c00914/"
     },
     {
       label: "日本整形外科学会 変形性関節症",
@@ -376,8 +399,8 @@ const ARTICLE_REFERENCE_PRESETS = {
   ],
   "sacroiliac-joint": [
     {
-      label: "Tyneside Integrated Musculoskeletal Services Sacroiliac joint pain",
-      url: "https://www.tims.nhs.uk/wp-content/uploads/2024/08/tims-sacroiliac-joint-pain.pdf"
+      label: "Tyneside Integrated Musculoskeletal Service｜仙腸関節の痛み（英語・PDF）",
+      url: "https://www.tims.nhs.uk/wp-content/uploads/2024/08/tims-sacroiliac-pain-aug2024.pdf"
     },
     {
       label: "American Family Physician Sacroiliac Joint Dysfunction: Diagnosis and Treatment",
