@@ -243,3 +243,51 @@ button.reserve-method-card__action:hover, button.reserve-method-card__action:foc
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
 }
+
+/* Use the same entrance and action colours as the main site. */
+:root {
+  --reserve-green: #006258;
+  --reserve-green-dark: #093b35;
+  --reserve-cream: #fcf9f2;
+  --reserve-line: #007d3a;
+  --reserve-yellow: #ffdf35;
+}
+.reserve-brand strong { font-size: clamp(19px,2vw,28px); }
+.reserve-hero { background: var(--reserve-green); border-bottom: 5px solid var(--reserve-yellow); }
+.reserve-hero h1, .reserve-hero__lead { color: white; }
+.reserve-hero h1 span, .reserve-eyebrow { color: var(--reserve-yellow); }
+.reserve-hero__photo { border-radius: 20px 20px 56px 20px; }
+.reserve-hero__photo img { filter: brightness(1.055) contrast(1.03) saturate(1.09); }
+.reserve-facts li span { font-size: 14px; }
+.reserve-facts li strong { font-size: 16px; }
+.reserve-method-card--web .reserve-method-card__action, .reserve-submit {
+  color: var(--reserve-green-dark);
+  background: var(--reserve-yellow);
+  font-size: 18px;
+  border-radius: 12px;
+}
+.reserve-method-card--web button.reserve-method-card__action:is(:hover,:focus-visible), .reserve-submit:is(:hover,:focus-visible) {
+  background: #ffed85;
+  color: var(--reserve-green-dark);
+  outline: 3px solid var(--reserve-green);
+  outline-offset: 2px;
+}
+.reserve-submit-note { font-size: 14px; }
+@media (max-width: 680px) {
+  .reserve-header__access { display: none; }
+  .reserve-brand strong { letter-spacing: .02em; }
+  .reserve-hero__grid { display: flex; flex-direction: column-reverse; gap: 18px; padding: 16px 0 24px; }
+  .reserve-hero__photo { height: auto; min-height: 0; border-radius: 12px; }
+  .reserve-hero__photo img { height: auto; min-height: 0; max-height: 300px; aspect-ratio: 1.9; object-position: center 30%; }
+  .reserve-hero h1 { font-size: clamp(26px,7.5vw,34px); line-height: 1.35; }
+  .reserve-eyebrow { font-size: 14px; }
+  .reserve-hero__lead { font-size: 16px; margin-top: 14px; }
+  .reserve-facts { gap: 5px; }
+  .reserve-facts li { min-height: 72px; padding: 7px 1px; gap: 5px; }
+  .reserve-facts li span { font-size: 12px; letter-spacing: 0; }
+  .reserve-facts li strong { font-size: 14px; }
+  .reserve-facts svg { width: 19px; height: 19px; }
+  .reserve-choice { padding-top: 32px; }
+  .reserve-method-card__action { min-height: 52px; font-size: 16px; }
+  .reserve-choice :is(p,li), .reserve-choice .reserve-method-card p { font-size: 15px; }
+}

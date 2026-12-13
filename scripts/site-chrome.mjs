@@ -4,11 +4,11 @@ import { fileURLToPath } from "node:url";
 
 const root = process.cwd();
 export const primaryNavigation = [
-  ["/", "TOP"], ["/symptoms/knee-pain.html", "膝の痛みについて"],
-  ["/#first-visit", "初回の流れ・料金"], ["/msm.html", "施術について（MSMメソッド）"],
+  ["/#first-visit", "初めての方へ"], ["/symptoms/", "症状別"],
+  ["/symptoms/knee-pain.html", "膝の痛み"], ["/msm.html", "施術について"],
   ["/staff.html", "院長紹介"], ["/access.html", "アクセス・道順"], ["/faq.html", "よくある質問"]
 ];
-const moreNavigation = [["/voices.html", "患者様のお声"], ["/symptoms/", "症状別ページ"], ["/blog/", "コラム"], ["/news.html", "お知らせ"]];
+const moreNavigation = [["/", "TOP"], ["/voices.html", "患者様のお声"], ["/blog/", "コラム"], ["/news.html", "お知らせ"]];
 const links = (items, current = "") => items.map(([href, label]) => `<a href="${href}"${href === current ? ' aria-current="page"' : ""}>${label}</a>`).join("\n");
 
 export async function loadSiteChrome() {

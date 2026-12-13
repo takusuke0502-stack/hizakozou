@@ -67,3 +67,217 @@
 .circle-link b { text-align: center; font-size: 12px; line-height: 1.35; }
 .column__intro .circle-link span, .news-showcase__intro .circle-link span { font-size: 18px; }
 .approach__links + .clinic-topic-links { justify-content: center; }
+
+/* Shared identity for the clinic, condition guides and reading room. */
+:root {
+  --pine: #006258;
+  --fir: #093b35;
+  --sun: #ffdf35;
+  --linen: #fcf9f2;
+  --clinic-sans: "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+}
+.clinic-header .clinic-header__inner {
+  display: flex;
+  justify-content: space-between;
+  gap: clamp(12px,1.55vw,24px);
+  min-height: 80px;
+  padding: 12px clamp(20px,3vw,46px);
+}
+.clinic-brand__small { display: none; }
+.clinic-brand { gap: 8px; }
+.clinic-brand strong { font-size: clamp(23px,2.14vw,32px); color: var(--fir); letter-spacing: .035em; }
+.clinic-desktop-nav { gap: clamp(12px,1.25vw,20px); color: var(--fir); font-size: clamp(15px,1.23vw,18px); }
+.clinic-desktop-nav a { display: flex; align-items: center; min-height: 44px; border-bottom: 3px solid transparent; }
+.clinic-desktop-nav a:is(:hover,[aria-current]) { border-color: var(--sun); color: var(--pine); }
+.clinic-header .clinic-header-contact { background: #00833b; color: white !important; border-color: transparent; font-size: 16px; min-width: max-content; padding: 6px 14px; }
+.clinic-header .clinic-header-contact:hover { background: #006b31; }
+.clinic-header-contact::before { width: 34px; height: 34px; }
+.clinic-instagram-link { border-color: transparent; }
+.clinic-menu-toggle { border: none; gap: 6px; color: var(--fir); }
+.clinic-menu-toggle span, .clinic-menu-toggle::after { width: 26px; height: 2px; background: currentColor; }
+.clinic-menu-toggle::after { content: ""; }
+.clinic-mobile-nav a { font-size: 16px; line-height: 1.5; color: var(--fir); }
+.clinic-footer { background: #063f39; border-top: 5px solid var(--sun); }
+.clinic-footer .footer-text, .clinic-footer .footer-title, .clinic-footer nav a, .clinic-footer address { font-size: 15px; }
+.clinic-footer nav a { padding-block: 9px; }
+.clinic-footer .clinic-footer__copyright { font-size: 13px; }
+.clinic-contact { background: var(--linen); }
+.clinic-contact h2 { color: var(--fir); }
+.clinic-contact p { font-size: 17px; }
+.clinic-contact__actions a { font-size: 17px; border-radius: 12px; }
+.clinic-contact a.clinic-contact__line { background: #007e3c; }
+.clinic-contact a.clinic-contact__phone { background: var(--sun); border-color: transparent; color: var(--fir); }
+.clinic-contact .clinic-contact__note { font-size: 14px; }
+.clinic-topic-links a, .clinic-topic-note a { color: #006254; font-weight: 700; }
+@media(max-width: 1250px) {
+  .clinic-header .clinic-header__inner { padding-inline: 2%; gap: 12px; }
+  .clinic-header-actions { gap: 4px; }
+  .clinic-brand__mark { width: 44px; height: 44px; }
+}
+@media(max-width: 740px) {
+  .clinic-header .clinic-header__inner { min-height: 64px; gap: 4px; padding: 8px 3%; }
+  .clinic-brand strong { font-size: clamp(17px,5.1vw,23px); letter-spacing: 0; }
+  .clinic-brand__mark { width: 34px; height: 34px; }
+  .clinic-brand { gap: 4px; }
+  .clinic-header .clinic-header-contact { min-width: 44px; padding: 0; }
+  .clinic-header-contact span { display: none; }
+  .clinic-header-contact::before { width: 42px; height: 42px; }
+  .clinic-mobile-nav:not([hidden]) { padding-inline: 4%; gap: 0 10px; }
+  .clinic-footer nav { gap: 4px 12px; }
+}
+@media(max-width: 370px) { .clinic-header .clinic-instagram-link { display: none; } }
+
+/* Preserve skin tones and the white walls. Never recolour diagrams or documents. */
+body img:is([src*="/photo-"],[src*="/flow-"],[src*="/director-kawakami-"],[src*="/clinic-"],[src*="/hero-consultation"]) {
+  filter: brightness(1.065) saturate(1.13) contrast(1.035);
+}
+body.home .walk__photo img { filter: brightness(1.055) contrast(1.03) saturate(1.15); }
+body.home .director__photo img, body .representative-hero__photo img, body .home-voice-story__photo img {
+  filter: brightness(1.035) contrast(1.025) saturate(1.04);
+}
+
+
+/* The introduction is deep green. Keep long explanations on paper backgrounds. */
+body :is(.detail-heading, .faq-hero, .representative-hero, .news-index__heading),
+body.msm-page .page-hero--msm {
+  background: var(--pine) !important;
+  color: white;
+  border-bottom: 5px solid var(--sun);
+}
+body .news-index__heading h1 { font-size: clamp(24px,6vw,44px); }
+body .news-index__heading { padding: clamp(22px,4vw,54px); border-radius: 18px 18px 0 0; }
+body.msm-page .page-hero--msm { align-items: center; }
+body.msm-page .page-hero__copy { padding: clamp(25px,4vw,60px); }
+body main :is(.detail-heading,.faq-hero,.representative-hero,.news-index__heading,.page-hero--msm) :is(h1,p,a,span,li,small,strong) {
+  color: white !important;
+  border-color: #a8d8c9;
+}
+body main :is(.detail-heading,.faq-hero,.representative-hero,.news-index__heading,.page-hero--msm) :is(.eyebrow,h1 em,.staff-hero-highlight,.under-link) {
+  color: var(--sun) !important;
+  background: none !important;
+  box-shadow: none;
+}
+body main :is(.faq-hero,.detail-heading,.page-hero--msm) p:not(.eyebrow) { font-size: clamp(16px,1.5vw,19px); line-height: 1.9; }
+body main :is(.faq-hero,.detail-heading,.representative-hero,.page-hero--msm) .eyebrow { font-size: 15px; font-weight: 800; }
+body .faq-card summary, body .faq-card summary span { color: var(--fir); font-size: clamp(17px,1.6vw,20px); }
+body .faq-card summary span b { background: var(--pine) !important; color: white !important; }
+body .faq-card[open] { background: var(--linen); }
+body .faq-card[open] summary span b { background: var(--sun) !important; color: var(--fir) !important; }
+body .symptom-hub .symptom-hub__card { background: var(--linen); border-bottom: 3px solid #b6d9ce; }
+body .symptom-hub .symptom-hub__card:hover { border-color: var(--pine); }
+body .symptom-hub__card :is(p,small) { font-size: 16px; line-height: 1.65; }
+body .symptom-hub__card h2 { color: var(--pine); }
+body .home-title-accent, body.home main .section .section-heading h2, body .representative-heading h2, body .hip-section h2 {
+  color: var(--fir);
+}
+body .representative-heading h2, body .hip-section .hip-prose > h2, body .access-card__head h2 {
+  border: 0;
+  border-left: 6px solid var(--sun);
+  padding: .15em .55em;
+  line-height: 1.5;
+}
+body .representative-heading .staff-section-number { background: var(--pine); }
+body :is(.section-heading, .representative-heading, .column__intro) > .eyebrow {
+  font: 800 14px/1.6 var(--clinic-sans);
+  color: var(--pine);
+  letter-spacing: .12em;
+}
+body main .button.button--line { background-color: #007d3a; color: white; border-radius: 12px; }
+body .button.button--line:hover { background: #00652f; color: white; }
+body main .button.button--outline,
+body .closing .contact-form__submit.button, body .story-booking-bar a:not(.story-booking-bar__line) {
+  background: var(--sun);
+  color: var(--fir);
+  border-color: transparent;
+  border-radius: 12px;
+  font-weight: 800;
+}
+body main .button.button--outline:hover, body .closing .contact-form__submit.button:hover { background: #ffed85; color: var(--fir); }
+body :is(.home-approach-photo,.welcome__photo,.director__photo,.page-hero__photo,.representative-hero__photo) img { opacity: 1; }
+body.home .section:is(.approach,.director,.column),body.msm-page .section.method-description { background-color: var(--linen); }
+body.home .campaign-promo { background: white; }
+body.home .campaign-promo .campaign-promo__inner { background: var(--linen); border: 1px solid #e4e0d7; border-top: 5px solid var(--sun); border-radius: 18px; }
+body.home .campaign-promo .campaign-promo__price strong { color: var(--pine); }
+body.home main .section .section-heading h2 { font-weight: 800; }
+body main .closing, body main .symptom-closing { background: #e7f5ef; }
+body main .closing .closing__inner > :is(h2,p) { color: var(--fir) !important; }
+body .news-index .news-index__label { color: var(--pine); }
+body .contact-line-pop a[href*="lin.ee"], body main a.btn-line { background: #007d3a; color: white; }
+body .lp-access-hours .lp-access-hours__table td, body .lp-access-hours p span { color: #a94210; }
+body .blog-column-index .blog-index-heading { width: 100%; max-width: none; }
+
+
+/* Symptom detail templates, including the earlier blue layout. */
+body:has(main .troubles-check) {
+  --blue-50: #ecf8f5;
+  --blue-100: #d8f0e9;
+  --blue-500: #007b69;
+  --blue-600: var(--pine);
+  --blue-700: #005b50;
+  --blue-800: #004c44;
+  --blue-900: var(--fir);
+}
+body:has(.troubles-check) .breadcrumb { padding: 16px 0; }
+body:has(.troubles-check) .breadcrumb__nav { flex-wrap: wrap; font-size: 14px; line-height: 1.7; }
+body main .hero:has(.hero__title) { background: var(--pine); border-bottom: 5px solid var(--sun); padding: clamp(28px,4vw,56px) 0; }
+body .hero:has(.hero__title)::before { background: none; }
+body .hero .hero__inner .hero__label { background: none; color: var(--sun); padding: 0; border: 0; font-size: 16px; }
+body .hero .hero__inner .hero__title { color: white; line-height: 1.4; font-size: clamp(28px,4.5vw,56px); }
+body .hero .hero__inner .hero__catch { color: white; border-color: var(--sun); }
+body .troubles-check { background: var(--linen); }
+body .troubles-check__heading, body .lateral-section-title { color: var(--fir); }
+body .troubles-check .troubles-check__heading { background: none; color: var(--fir); border-bottom: 4px solid var(--sun); line-height: 1.5; text-wrap: balance; }
+body .troubles-check .troubles-check__heading::after { display: none; }
+body .troubles-check__list li { font-size: clamp(16px,1.55vw,19px); }
+body .symptom-page-toc .symptom-page-toc__link { color: var(--pine); }
+body.disease-refresh-page .disease-lead { border-top: 5px solid var(--sun); background: var(--pine); }
+body .disease-lead .container p { color: white; font-weight: 600; line-height: 1.9; }
+body .mobile-cta a.mobile-cta__btn--tel { color: var(--fir); background: var(--sun); }
+body .mobile-cta a.mobile-cta__btn--line { background: #007d3a; color: white; }
+body:has(.mobile-cta) .page-top-button { background: var(--pine); color: white; }
+@media (max-width: 820px) {
+  body:has(.mobile-cta) .page-top-button { bottom: calc(94px + env(safe-area-inset-bottom)) !important; }
+}
+body .mobile-cta a .mobile-cta__sub { color: inherit; opacity: 1; }
+body .symptom-image-hero__image,body .story-hero-art img { filter: brightness(1.035) saturate(1.08); }
+body .hip-hero .story-hero-actions { background: var(--pine); }
+body .hip-hero .story-hero-actions a.button.hip-hero__cta { background: var(--sun); color: var(--fir); border: none; border-radius: 12px; }
+body .hip-hero .story-hero-actions a.button.hip-hero__cta:hover { background: #ffed85; color: var(--fir); }
+body .hip-hero .story-hero-actions a.hip-text-link { color: white !important; border-color: white !important; }
+body .hip-hero .story-hero-actions a:focus-visible { outline: 3px solid white; outline-offset: 3px; }
+body .frontknee-factor .frontknee-factor__number { color: white !important; background: var(--pine); }
+body.article-page #main .article-card .tag-list .tag { background: #eaf5ef; color: var(--fir); }
+body.home .home-voice-gallery__photo img { filter: brightness(1.055) saturate(1.07) contrast(1.03); }
+body .representative-heading h2 { border: none !important; border-left: 6px solid var(--sun) !important; }
+body .hip-section .story-section-number { background: var(--pine); color: var(--sun); }
+
+/* Reading and filtering */
+body.blog-page #main .blog-index-heading {
+  background: var(--pine);
+  border-bottom: 5px solid var(--sun);
+  border-radius: 18px 18px 0 0;
+  padding: clamp(22px,4vw,50px) clamp(16px,3vw,38px);
+}
+body.blog-page #main .blog-index-heading :is(h1,p) { color: white; }
+body.blog-page #main .blog-index-heading .eyebrow { color: var(--sun); font-weight: 800; }
+body.blog-page #main .column-search button[type=submit] { color: var(--fir); background: var(--sun); border-color: var(--sun); font-weight: 800; }
+body.blog-page #main :is(.column-search input, .blog-index-controls__filters select) { font-size: 16px; min-height: 48px; }
+body.blog-page #main .article-list-item__link:hover { background: var(--linen); }
+body.blog-page #main .article-list-item__title { color: var(--fir); font-size: clamp(18px,1.7vw,22px); }
+body.article-page #main :is(.article-hero-wrap,.article-main) { background: var(--linen); }
+body.article-page #main .article-card { border-top: 7px solid var(--pine); border-radius: 14px 14px 0 0; }
+body.article-page #main .article-card h1 { font-weight: 800; color: var(--fir); }
+body.article-page #main .article-meta .pill { color: var(--fir); background: var(--sun); font-size: 15px; }
+body.article-page #main .article-lead { color: #27443f; font-size: clamp(17px,1.4vw,19px); line-height: 1.95; }
+body.article-page #main .article-content .article-section > h2 {
+  background: #e9f6f1; border: 0; border-left: 6px solid var(--pine);
+  color: var(--fir); padding: .48em .62em; border-radius: 0 10px 10px 0;
+}
+body.article-page #main .article-content .article-mid-cta__button { background: var(--sun); color: var(--fir); font-weight: 800; }
+@media (max-width: 740px) {
+  body .symptom-hub .symptom-hub__card :is(p,small) { font-size: 15px; }
+  body .clinic-footer nav a { font-size: 14px; }
+  body .clinic-footer address { font-size: 14px; }
+  body.blog-page #main .blog-index-heading h1 { font-size: clamp(22px,6.4vw,30px); text-wrap: balance; }
+  body.msm-page .page-hero__copy { padding: 22px 6% 30px; }
+}

@@ -1,0 +1,177 @@
+/* The movement photograph stays uncropped vertically. Keep the copy outside it. */
+.walk {
+  display: grid;
+  position: relative;
+  isolation: isolate;
+  margin: auto;
+  max-width: 1460px;
+  min-height: min(53.5vw, 781px);
+  align-items: center;
+  overflow: hidden;
+  color: white;
+  background: var(--pine);
+}
+.walk__photo {
+  position: absolute;
+  inset: 0 0 0 39%;
+  z-index: -1;
+  clip-path: polygon(22% 0, 100% 0, 100% 100%, 0 100%);
+}
+.walk__photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 32% 50%;
+}
+.walk__copy {
+  padding: 3.5% 0 4% 4.5%;
+  font-weight: 700;
+  text-align: left;
+  font-family: var(--clinic-sans);
+}
+.walk .walk__place {
+  display: flex;
+  align-items: center;
+  gap: .6em;
+  color: var(--sun);
+  font-size: min(2.25vw, 33px);
+  line-height: 1.5;
+  margin: 0 0 .8em;
+}
+.walk__place::after { content: ""; width: 3.5em; border-top: .1em solid; }
+.walk #home-title {
+  color: white;
+  font: 900 min(6.32vw, 92px)/1.23 var(--clinic-sans);
+  letter-spacing: -.035em;
+  margin: 0 0 0 -.035em;
+}
+.walk #home-title em { font-style: normal; color: var(--sun); }
+.walk .walk__intro {
+  color: white;
+  margin: 1em 0 1.4em;
+  font-size: min(1.92vw, 28px);
+  letter-spacing: 0;
+  line-height: 1.65;
+}
+.walk a.walk__visit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .85em;
+  min-height: 48px;
+  border-radius: .78em;
+  padding: .73em 1.21em;
+  background: var(--sun);
+  color: var(--fir);
+  font: 800 min(2.22vw,32px)/1.5 var(--clinic-sans);
+  text-decoration: none;
+  box-shadow: 0 6px 14px #00261f35;
+}
+.walk__visit::after, .walk-areas nav a::after, .visit-facts a::before {
+  content: "";
+  flex: none;
+  width: 1.3em;
+  height: 1.3em;
+  background: currentColor;
+  mask: var(--icon) center / contain no-repeat;
+}
+.walk__visit { --icon: url(/image/icons/arrow-right.svg); }
+.walk a.walk__visit:hover { background: #fff19b; }
+.walk__visit:focus-visible { outline: 4px solid white; outline-offset: 5px; }
+.home .visit-facts {
+  display: grid;
+  grid-template-columns: 1.24fr 1fr 1fr;
+  align-items: center;
+  margin: auto;
+  background: white;
+  max-width: 1400px;
+  padding: clamp(20px,2vw,32px) 2%;
+}
+.visit-facts a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .85em;
+  color: var(--fir);
+  font: 800 min(2.24vw,32px)/1.34 var(--clinic-sans);
+  text-decoration: none;
+  letter-spacing: 0;
+  min-height: 2.75em;
+}
+.visit-facts a + a { border-left: 1px solid #599a8a; }
+.visit-facts a::before { color: #007653; width: 2.15em; height: 2.15em; }
+.visit-facts a:first-child { --icon: url(/image/icons/tag.svg); }
+.visit-facts a:first-child::before { color: #efbd00; }
+.visit-facts a:nth-child(2) { --icon: url(/image/icons/clock.svg); }
+.visit-facts a:last-child { --icon: url(/image/icons/train-front.svg); }
+.visit-facts strong { font: 900 1.44em/1.05 var(--clinic-sans); }
+.visit-facts a:first-child strong { font-size: 1.82em; }
+.visit-facts small { font-size: .68em; }
+.visit-facts a:hover, .walk-areas a:hover { color: #00785e; text-decoration: underline; text-underline-offset: .2em; }
+.home .walk-areas {
+  padding: clamp(48px,4.4vw,75px) 12px 36px;
+  text-align: center;
+  color: var(--fir);
+  background: var(--linen);
+  mask: url(/redesign/assets/intro-wave.svg) top/100% 80px no-repeat, linear-gradient(#000 0 0) bottom/100% calc(100% - 79px) no-repeat;
+}
+.home .walk-areas h2 {
+  font: 800 clamp(23px,3vw,42px)/1.5 var(--clinic-sans);
+  color: inherit;
+  margin: 0 0 .55em;
+}
+.walk-areas nav { display: flex; justify-content: center; margin: 0 auto 20px; }
+.walk-areas nav a {
+  width: min(31%, 240px);
+  min-height: 48px;
+  font: 800 clamp(20px,2.5vw,34px)/1.6 var(--clinic-sans);
+  text-decoration: underline 3px #008366;
+  text-underline-offset: .32em;
+  display: inline-flex;
+  gap: .5em;
+  align-items: center;
+  justify-content: center;
+  color: inherit;
+}
+.walk-areas nav a + a { border-left: 1px solid #80ac9f; }
+.walk-areas nav a::after { --icon: url(/image/icons/chevron-right.svg); width: .88em; height: .88em; color: var(--pine); }
+.walk-areas > a { display: inline-block; padding: 10px; font-weight: bold; color: var(--pine); text-decoration: underline; text-underline-offset: .3em; }
+@media (max-width: 740px) {
+  .walk { display: block; max-width: none; }
+  .walk__photo { position: relative; inset: auto; display: block; clip-path: none; height: min(78vw, 490px); }
+  .walk__copy {
+    position: relative;
+    width: min(100%, 530px);
+    margin: 0 auto;
+    padding: 8px min(7%, 46px) 24px;
+  }
+  .walk::before {
+    content: "";
+    background: var(--pine);
+    mask: url(/redesign/assets/section-wave.svg) center/100% 100% no-repeat;
+    position: absolute;
+    inset: calc(min(78vw, 490px) - 22px) 0 auto;
+    height: 24px;
+  }
+  .walk .walk__place { font-size: clamp(17px,5.2vw,24px); margin-bottom: .28em; }
+  .walk #home-title { font-size: min(12.7vw,60px); line-height: 1.18; }
+  .walk .walk__intro { font-size: min(4.55vw,20px); margin: .52em 0 .85em; line-height: 1.5; }
+  .walk a.walk__visit { width: 100%; font-size: min(5.4vw,24px); padding: .68em .3em; }
+  .home .visit-facts { grid-template-columns: 1fr; padding: 8px 7% 0; max-width: 490px; }
+  .visit-facts a { justify-content: flex-start; padding: .5em 6%; font-size: clamp(18px,5vw,22px); min-height: 3em; }
+  .visit-facts a + a { border: 0; border-top: 1px solid #91bcb0; }
+  .visit-facts a::before { width: 1.75em; height: 1.75em; }
+  .visit-facts a:last-child br { display: none; }
+  .visit-facts a:first-child span { font-size: .86em; }
+  .visit-facts a:first-child strong { font-size: 2em; }
+  .home .walk-areas { padding-top: 46px; }
+}
+@media (max-width: 370px) {
+  .visit-facts a { padding-inline: 0; }
+  .walk-areas nav a { gap: .25em; }
+}
+
+/* Reserve the director portrait before lazy loading, including anchor jumps. */
+.home .director__photo { width: min(100%, 395px); }
+.home #first-visit, .home #first-visit-discount { scroll-margin-top: 12px; }
