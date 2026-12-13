@@ -127,15 +127,25 @@
 }
 @media(max-width: 370px) { .clinic-header .clinic-instagram-link { display: none; } }
 
-/* Preserve skin tones and the white walls. Never recolour diagrams or documents. */
-body img:is([src*="/photo-"],[src*="/flow-"],[src*="/director-kawakami-"],[src*="/clinic-"],[src*="/hero-consultation"]) {
-  filter: brightness(1.065) saturate(1.13) contrast(1.035);
+/* Same sRGB curve as the chosen preview. Only photographic assets belong here.
+   Match the fallback src so picture and srcset variants receive one filter.
+   Avoid the patient-voice scans, the licence, maps, icons and illustrations. */
+body img:is(
+  [src*="image/photo-"], [src*="image/flow-"], [src*="image/director-kawakami-"],
+  [src*="image/clinic-"], [src*="image/staff-greeting-"], [src*="image/therapy-room-"],
+  [src*="image/voice-"], [src*="image/access-step"], [src*="image/access-entrance-"],
+  [src*="image/access-exterior"], [src*="image/blog/iliopsoas-seated-self-care/"],
+  [src*="image/redesign/stenosis-walking-photo-"],
+  [src*="image/redesign/"][src*="-hero-"],
+  [src*="image/symptom-hero/"],
+  [src$="/sciatica-symptom.webp"], [src$="/knee-symptom-wide.webp"],
+  [src$="/knee-pain.webp"], [src$="/knee-symptom-close.webp"],
+  [src$="/hip-osteoarthritis-symptom.webp"], [src$="/lower-back-symptom.webp"],
+  [src$="/hand-symptom.webp"], [src$="/knee-symptom.webp"], [src$="/hiza2.webp"],
+  [src$="/frozen-shoulder-symptom.webp"], [src$="/ago.webp"], [src$="/hizi.webp"]
+) {
+  filter: url("#clinic-daylight") saturate(1.14);
 }
-body.home .walk__photo img { filter: brightness(1.055) contrast(1.03) saturate(1.15); }
-body.home .director__photo img, body .representative-hero__photo img, body .home-voice-story__photo img {
-  filter: brightness(1.035) contrast(1.025) saturate(1.04);
-}
-
 
 /* The introduction is deep green. Keep long explanations on paper backgrounds. */
 body :is(.detail-heading, .faq-hero, .representative-hero, .news-index__heading),
@@ -239,7 +249,6 @@ body:has(.mobile-cta) .page-top-button { background: var(--pine); color: white; 
   body:has(.mobile-cta) .page-top-button { bottom: calc(94px + env(safe-area-inset-bottom)) !important; }
 }
 body .mobile-cta a .mobile-cta__sub { color: inherit; opacity: 1; }
-body .symptom-image-hero__image,body .story-hero-art img { filter: brightness(1.035) saturate(1.08); }
 body .hip-hero .story-hero-actions { background: var(--pine); }
 body .hip-hero .story-hero-actions a.button.hip-hero__cta { background: var(--sun); color: var(--fir); border: none; border-radius: 12px; }
 body .hip-hero .story-hero-actions a.button.hip-hero__cta:hover { background: #ffed85; color: var(--fir); }
@@ -247,7 +256,6 @@ body .hip-hero .story-hero-actions a.hip-text-link { color: white !important; bo
 body .hip-hero .story-hero-actions a:focus-visible { outline: 3px solid white; outline-offset: 3px; }
 body .frontknee-factor .frontknee-factor__number { color: white !important; background: var(--pine); }
 body.article-page #main .article-card .tag-list .tag { background: #eaf5ef; color: var(--fir); }
-body.home .home-voice-gallery__photo img { filter: brightness(1.055) saturate(1.07) contrast(1.03); }
 body .representative-heading h2 { border: none !important; border-left: 6px solid var(--sun) !important; }
 body .hip-section .story-section-number { background: var(--pine); color: var(--sun); }
 

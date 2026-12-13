@@ -257,7 +257,10 @@ button.reserve-method-card__action:hover, button.reserve-method-card__action:foc
 .reserve-hero h1, .reserve-hero__lead { color: white; }
 .reserve-hero h1 span, .reserve-eyebrow { color: var(--reserve-yellow); }
 .reserve-hero__photo { border-radius: 20px 20px 56px 20px; }
-.reserve-hero__photo img { filter: brightness(1.055) contrast(1.03) saturate(1.09); }
+/* Match the real-photo preview, retaining the source pixels and expressions. */
+body img:is([src*="image/clinic-leg-treatment-"], [src*="image/director-kawakami-"]) {
+  filter: url("#clinic-daylight") saturate(1.14);
+}
 .reserve-facts li span { font-size: 14px; }
 .reserve-facts li strong { font-size: 16px; }
 .reserve-method-card--web .reserve-method-card__action, .reserve-submit {

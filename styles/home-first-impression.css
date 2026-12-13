@@ -1,11 +1,4 @@
 @charset "UTF-8";
-/* Scoped to the published TOP. Improve photographic depth without changing files. */
-.home .welcome__detail img,
-.home .director__photo img,
-.home .home-voice-gallery__photo img,
-.home .home-voice-story__photo img {
-  filter: saturate(1.14) contrast(1.07) brightness(.98);
-}
 /* Decorative flourish follows the rounded shapes of the hero photos. */
 .home .hero-decoration {
   display: block;
