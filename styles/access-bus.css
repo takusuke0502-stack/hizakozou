@@ -1,0 +1,215 @@
+/* The two branches meet above the stops served by both routes. */
+.bus-guide {
+  --bus-green: #105b4c;
+  --bus-blue: #235c8e;
+  --bus-paper: #f4f7f2;
+  color: #163d36;
+}
+.bus-guide .access-card__head p {
+  margin-top: 10px;
+}
+.bus-routes,
+.bus-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+.bus-map {
+  margin: 0;
+  padding: 24px clamp(10px, 1.5vw, 24px);
+  background: var(--bus-paper);
+  border: 1px solid #d4e2d9;
+  border-radius: 20px;
+  text-align: center;
+  line-height: 1.5;
+}
+.bus-guide h3 {
+  font-size: clamp(20px, 2vw, 24px);
+  line-height: 1.5;
+}
+.bus-fork {
+  display: flex;
+  margin-top: 18px;
+}
+.bus-line {
+  --route: var(--bus-green);
+  width: 50%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 0 3px 38px;
+  font-size: clamp(16px, 1.5vw, 18px);
+}
+.bus-line + .bus-line {
+  --route: var(--bus-blue);
+}
+.bus-line strong {
+  color: white;
+  background: var(--route);
+  padding: 2px 18px;
+  border-radius: 8px;
+  font-size: 22px;
+  letter-spacing: 0.04em;
+}
+.bus-name {
+  display: inline-block;
+}
+.bus-line b {
+  color: var(--route);
+}
+.bus-line > b {
+  font-size: clamp(17px, 1.7vw, 20px);
+}
+.bus-line::after {
+  content: "";
+  position: absolute;
+  width: calc(50% + 2px);
+  height: 22px;
+  bottom: 0;
+  right: 0;
+  border: solid var(--route);
+  border-width: 0 0 4px 4px;
+  border-bottom-left-radius: 16px;
+}
+.bus-line + .bus-line::after {
+  left: 0;
+  transform: scaleX(-1);
+}
+.bus-stops {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  padding-block: 14px 21px;
+  position: relative;
+  background: linear-gradient(#376558, #376558) center / 4px 100% no-repeat;
+}
+.bus-stops span {
+  padding-inline: 12px;
+  background: var(--bus-paper);
+}
+.bus-stops::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: calc(50% - 9px);
+  border: 9px solid transparent;
+  border-top: 12px solid #376558;
+  border-bottom: none;
+}
+.bus-arrival {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #124e42;
+  color: white;
+  font-size: clamp(21px, 2.2vw, 26px);
+  font-weight: 700;
+  padding: 12px 0;
+  border-radius: 10px;
+}
+.bus-arrival span {
+  background: #ffde72;
+  color: #273c32;
+  padding: 1px 7px;
+  border-radius: 5px;
+  font-size: 16px;
+}
+.bus-map figcaption {
+  margin: 14px 4px 0;
+  text-align: left;
+}
+.bus-walk {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  margin: 20px 0 30px;
+  padding: 16px;
+  background: #fff8e2;
+  line-height: 1.65;
+}
+.bus-walk div {
+  margin-right: auto;
+}
+.bus-walk b {
+  font-size: 20px;
+}
+.bus-links {
+  gap: 0 28px;
+  margin-top: 8px;
+}
+.bus-guide a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 50px;
+  padding: 9px 2px;
+  border-bottom: 1px solid #7caa9b;
+  line-height: 1.55;
+  color: var(--bus-green);
+}
+.bus-guide a::after {
+  content: "→";
+}
+.bus-guide .bus-walk a::after {
+  content: "↓";
+}
+.bus-guide a:hover,
+.bus-guide a:focus-visible {
+  text-decoration: underline;
+}
+@supports (grid-template-rows: subgrid) {
+  @media (min-width: 901px) {
+    .bus-map {
+      display: grid;
+      grid-template-rows: subgrid;
+      grid-row: span 5;
+      row-gap: 0;
+    }
+    .bus-stops {
+      align-content: center;
+    }
+  }
+}
+@media (max-width: 900px) {
+  .bus-routes,
+  .bus-links {
+    grid-template-columns: 1fr;
+  }
+  .bus-map {
+    padding: 20px 12px;
+  }
+  .bus-walk svg {
+    display: none;
+  }
+}
+@media (max-width: 400px) {
+  .bus-map {
+    padding-inline: 6px;
+  }
+  .bus-line > b {
+    font-size: 16px;
+  }
+  .bus-line {
+    padding-inline: 0;
+  }
+  .bus-name {
+    letter-spacing: -0.025em;
+  }
+  .bus-walk {
+    padding-inline: 10px;
+  }
+  .bus-links a {
+    font-size: 16px;
+  }
+}
+@media (min-width: 401px) and (max-width: 550px),
+  (min-width: 901px) and (max-width: 1100px) {
+  .bus-line > b {
+    font-size: 17px;
+  }
+}
