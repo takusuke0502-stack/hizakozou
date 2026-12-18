@@ -1,0 +1,42 @@
+{
+  "created": "2026-12-19",
+  "slug": "gym-walking-back-pain",
+  "tool": "ChatGPT image_gen",
+  "transparentBackground": false,
+  "assets": [
+    {
+      "key": "hero",
+      "prompt": "A single landscape 16:9 cover illustration in the style of a sensitive contemporary Japanese magazine essay, translucent watercolor over fine graphite contours on warm ivory paper. CRITICAL composition: the hero is ONE Japanese man around 65 standing with his face and torso perfectly centered on the vertical centerline at x=50 percent, because the image will also be cropped to a narrow vertical thumbnail through the exact center. Show him from the knees upward, generous breathing room above his head. His body faces to the right, three-quarter profile with a clearly visible face, calm slightly puzzled expression, short salt-and-pepper hair, wearing a sage-green short-sleeved athletic T-shirt and navy track pants. He pauses just outside a neighborhood fitness club after training, one hand reaching back to rest naturally on his own lower back, the other holding a small dark navy sports bag. In the left background through the bright open doorway behind him we can see two small but distinct stationary exercise bikes in the gym. To his right outside is a lovely sunlit, tree-lined Japanese residential sidewalk, summer green leaves and ochre light, receding in perspective. Clear tonal contrast with a light airy luminous background and slightly stronger clothing and face. Quiet, friendly natural everyday observations. No text, no signage, no symbols, no letters or numbers, no labels, no logos, no explanation graphics or arrows, no other people, no split frame, no pain marks. This is an original fictional character, not a photo or patient testimonial.",
+      "source": "content/assets/blog/gym-walking-back-pain/gym-walking-back-pain-hero.png",
+      "outputs": [
+        "image/blog/gym-walking-back-pain/gym-walking-back-pain-hero-480.webp",
+        "image/blog/gym-walking-back-pain/gym-walking-back-pain-hero-768.webp",
+        "image/blog/gym-walking-back-pain/gym-walking-back-pain-hero-1200.webp"
+      ]
+    },
+    {
+      "key": "compare",
+      "prompt": "Use case: illustration-story. Make one wide 16:9 landscape hero illustration for the top of a Japanese clinic's short personal essay about feeling fine on the exercise bike at a gym but experiencing low back discomfort while walking home. Two linked vignettes, no borders, left gently blends into right across the center with airy pale ivory unpainted space. A contemporary Japanese lifestyle magazine pen and translucent watercolor illustration on warm off-white watercolor paper. Highly legible faces, clean thin pencil lines, warm light, restrained sage greens and indigo. One original fictional active Japanese man around 65, short salt and pepper hair, sage short sleeve athletic shirt, navy track pants and white trainers. Left vignette is him seen from the side comfortably pedaling a recognizable upright stationary bicycle with pedals, flywheel casing, low handlebars, inside a bright gym, sitting normally, holding the handlebars, anatomically correct, facing right. In right vignette, the same man walks toward the right along a sunlit Japanese suburban footpath beside little trees, one hand resting at the small of his back, expression mildly concerned, he carries a small navy gym bag in his other hand. Show both bodies from head to shoes with both vignettes on the same ground line. Leave a comfortable margin of background above heads, below shoes and on both sides for slight cover cropping. No letters or type anywhere, no text, no signatures, no red pain markers, no check marks or arrows, no logos. No comparison of treatment results. Clear, mature, gently expressive natural drawing for a small phone screen.",
+      "source": "content/assets/blog/gym-walking-back-pain/gym-walking-back-pain-compare.png",
+      "outputs": [
+        "image/blog/gym-walking-back-pain/gym-walking-back-pain-compare-480.webp",
+        "image/blog/gym-walking-back-pain/gym-walking-back-pain-compare-768.webp",
+        "image/blog/gym-walking-back-pain/gym-walking-back-pain-compare-1200.webp"
+      ]
+    },
+    {
+      "key": "crossing",
+      "prompt": "A single horizontal 3:2 lifestyle editorial watercolor illustration for a Japanese clinic blog. The topic is how a person feels waiting at a red pedestrian light on their usual walk home from a gym. On the near sidewalk, foreground left-of-center, an active Japanese man around 65 with short salt-and-pepper hair, calm thoughtful face, sage-green short-sleeved athletic t-shirt, navy track pants and clean white sneakers stands still waiting comfortably a step back from the curb. He is seen from behind in a natural three-quarter profile, both feet on the pavement, holding a small navy gym bag in his right hand at his side. Across the street at upper right there is a clearly visible Japanese pedestrian signal showing a small red standing figure, lower lamp unlit. A single simple short zebra crossing leads across from his curb to a leafy residential Japanese neighborhood with a few low houses, trees, warm morning light. Compose this as one unbroken scene with clear perspective. Give some margin above his head and below his shoes. Quietly observant, not dramatic or posed. Thin graphite and translucent watercolor washes, pale cream paper texture, restrained warm sage and indigo palette. Make the person large enough to read on a phone. No words, letters, arrows, labels, logos, other people, cars, diagrams, pain markers, or text.",
+      "source": "content/assets/blog/gym-walking-back-pain/gym-walking-back-pain-crossing.png",
+      "outputs": [
+        "image/blog/gym-walking-back-pain/gym-walking-back-pain-crossing-480.webp",
+        "image/blog/gym-walking-back-pain/gym-walking-back-pain-crossing-768.webp",
+        "image/blog/gym-walking-back-pain/gym-walking-back-pain-crossing-1200.webp"
+      ]
+    }
+  ],
+  "existingClinicPhotos": [
+    "image/photo-counseling-768.webp",
+    "image/photo-hip-assessment-768.webp"
+  ]
+}
