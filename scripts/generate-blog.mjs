@@ -338,7 +338,10 @@ export async function parseSourceFile(filePath, context) {
   const meta = parseFrontmatter(frontmatter, filePath);
   const normalized = normalizeSourceBody(body);
   const parsedBody = parseMarkdownBody(normalized);
-  const relatedSymptoms = buildRelatedSymptoms(meta.symptoms, context.symptomLookup);
+  const relatedSymptoms = buildRelatedSymptoms(meta.symptoms, context.symptomLookup).map((item) => {
+    const description = meta[`symptomDescription.${item.label}`];
+    return description ? { ...item, description } : item;
+  });
 
   return {
     filePath,

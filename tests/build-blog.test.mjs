@@ -549,6 +549,7 @@ category: 膝痛
 region: 柏市
 tags: 膝痛,歩き方
 symptoms: 変形性膝関節症
+symptomDescription.変形性膝関節症: 記事専用の症状説明。
 heroImage: /image/blog/phase-1-source/phase-1-source-hero-1200.webp
 heroAlt: 歩き方を確認する様子
 author: 川上卓哉
@@ -577,6 +578,7 @@ draft: true
     }]])
   });
 
+  assert.equal(parsed.relatedSymptoms[0].description, "記事専用の症状説明。");
   assert.equal(parsed.updatedDate, "2026-07-18");
   assert.equal(parsed.heroAlt, "歩き方を確認する様子");
   assert.equal(parsed.layout, "readable-v3");
