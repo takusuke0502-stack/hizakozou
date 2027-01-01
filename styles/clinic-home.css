@@ -652,6 +652,10 @@ blockquote {
 .why h2 {
   margin: 0;
 }
+.why p + p,
+.day p + p {
+  margin-top: 0.9em;
+}
 .method {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
@@ -674,6 +678,11 @@ blockquote {
 .method i {
   font: italic 26px Georgia;
   color: #a25b31;
+}
+.method h3 span {
+  color: #8c4027;
+  font: italic 18px/1.4 Georgia, serif;
+  letter-spacing: 0.01em;
 }
 .method p {
   font-size: 17px;
@@ -1116,7 +1125,7 @@ html {
 }
 .day .wrap img {
   height: auto;
-  aspect-ratio: 1.31;
+  aspect-ratio: 16 / 9;
 }
 .d .area figure {
   margin-top: 26px;
@@ -1253,7 +1262,6 @@ footer {
 }
 .d .method article img {
   border-radius: 0;
-  aspect-ratio: 1.24;
 }
 .d .method i {
   color: #a4472c;
@@ -1262,11 +1270,8 @@ footer {
   grid-template-columns: 50% 44%;
   gap: 6%;
 }
-.d .day img {
-  object-position: 14% center;
-}
 .d .day h2 {
-  font-size: clamp(28px, 2.75vw, 39px);
+  font-size: clamp(24px, 2.55vw, 38px);
 }
 .d #director h3 {
   margin-bottom: 0;
@@ -1544,15 +1549,11 @@ footer .link {
   .d .area > div:first-child {
     position: static;
   }
-  .d .day .desk {
-    display: none;
-  }
   .d .day .wrap {
     grid-template-columns: 43% 51%;
   }
-  .d .day img {
-    aspect-ratio: 0.95;
-    object-position: 32% center;
+  .method h3 span {
+    font-size: 16px;
   }
 }
 @media (max-width: 740px) {
@@ -1561,10 +1562,7 @@ footer .link {
     gap: 25px;
   }
   .d .day h2 {
-    font-size: clamp(24px, 6.2vw, 33px);
-  }
-  .d .day .desk {
-    display: none;
+    font-size: clamp(21px, 6.55vw, 33px);
   }
   .d .area .choice {
     padding: 15px 0;
